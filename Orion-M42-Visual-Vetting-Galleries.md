@@ -27,7 +27,7 @@ Every one of our **30 brand-new 3-band `Young_L0_L6_PMO` candidates** (`fig12a�
 
 ![Young L0-L6 PMO Cutout Gallery Part 2](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/orion_m42/outputs/figures/fig12b_young_L_pmo_vet_11_20.png)
 
-### Ranks #21–#30 (`F213 = 22.70–23.88 AB`, $\sim 2\text{--}5\,M_{\rm Jup}$ Frontier)
+### Ranks #21–#30 (`F213 = 22.70–23.88 AB`, $`\sim 2\text{–}5\,M_{\rm Jup}`$ Frontier)
 *Demoted by visual inspection:* `#27` (`ID 2961`, sits directly on the tip of a bright linear filament/jet/spike in `F146/F158/F213`). Silver: `#29` (`ID 3486`, `23.48 AB`, mild `e = 0.20`). Deepest Gold standouts: `#28` (`ID 1807`, `23.32 AB`, `F106 SNR 13.4`, `dpos = 5 mas`) and `#30` (`ID 3431`, `23.88 AB`, `L5.3`, crisp point source dead-center in a dark dust pocket).
 
 ![Young L0-L6 PMO Cutout Gallery Part 3](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/orion_m42/outputs/figures/fig12c_young_L_pmo_vet_21_30.png)

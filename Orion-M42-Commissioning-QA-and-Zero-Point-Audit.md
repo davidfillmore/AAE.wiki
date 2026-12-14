@@ -35,7 +35,7 @@ Bright Trapezium OB stars cast intense 6-fold diffraction spikes across the inne
 ---
 
 ## 4. Commissioning `PID 1083` AB Zero-Point Audit vs. HAWK-I, VISTA & JWST
-Cross-checking our aperture photometry, official STScI L4 `psf_flux`, and direct `r = 12–16 px` (`0.66″–0.88″`) L3 pixel sums against log-$\lambda$-interpolated AB magnitudes from independent telescopes reveals a systematic commissioning offset in `PID 1083` (`roman_wfi_photom_0097.asdf`):
+Cross-checking our aperture photometry, official STScI L4 `psf_flux`, and direct `r = 12–16 px` (`0.66″–0.88″`) L3 pixel sums against log-$`\lambda`$-interpolated AB magnitudes from independent telescopes reveals a systematic commissioning offset in `PID 1083` (`roman_wfi_photom_0097.asdf`):
 
 | Reference Survey | Sample | `ΔZP(F106)` | `ΔZP(F158)` | `ΔZP(F213)` | `Δ(F106 − F158)` | `Δ(F158 − F213)` |
 |---|---|---:|---:|---:|---:|---:|
@@ -49,5 +49,5 @@ Cross-checking our aperture photometry, official STScI L4 `psf_flux`, and direct
 - Differential NIR colors largely cancel the `+0.45–0.67 mag` overall offset, leaving only a modest **`Δ(F158 − F213) ≈ +0.11 mag`** (`+0.06 mag` at faint unclipped mags) vs. VLT/HAWK-I.
 - In our [107-Candidate Substellar Catalog](Orion-M42-Substellar-Candidate-Catalog), we report **both** native `RomanCAL 1.2.0` `F213` AB magnitudes and HAWK-I zero-point-anchored `F213_zp = F213 − 0.45` mag.
 
-## 5. `F146` $Q_{\rm H_2O}$ Commissioning Caveat
+## 5. `F146` $`Q_{\rm H_2O}`$ Commissioning Caveat
 Visual vetting of Tier A (`Q_H2O`) cutouts showed that commissioning `F146` L3 dither-smearing along the southern overlap strip (`~0.31 mag` scatter) exceeds the subtle `~0.04–0.15 mag` 1.4 µm water-absorption dip across the ultra-wide `F146` (`0.93–2.00 µm`) passband. Consequently, our primary substellar selection uses clean `F062`-dropout + `F106/F158/F213` colors calibrated directly against Honaker et al. (2026), with single-exposure L2 `F146` PSF fitting or `G150` grism spectroscopy recommended for direct steam-band confirmation.

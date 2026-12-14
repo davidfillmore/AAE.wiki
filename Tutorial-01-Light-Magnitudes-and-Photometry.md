@@ -100,7 +100,7 @@ The **absolute magnitude** $`M`$ is the apparent magnitude an object would have 
 
 > **Worked Example 1B — Orion vs. Carina Distance Moduli:**
 > - **Orion Nebula (`M42`, $`d = 400\ \mathrm{pc}`$):** $`\mu_{\rm Orion} = 5\log_{10}(400/10) = 5\log_{10}(40) = 8.01\ \mathrm{mag}`$. An unreddened young `~3 M_Jup` PMO with $`M_{\rm F213} \approx 15.0\ \mathrm{AB}`$ appears at $`m_{\rm F213} = 15.0 + 8.01 = 23.01\ \mathrm{AB}`$ — comfortably `2.3 mag` above Roman's `25.3 AB` detection limit!
-> - **Carina / NGC 3324 ($`d = 2{,}350\ \mathrm{pc}`$):** $`\mu_{\rm Carina} = 5\log_{10}(2350/10) = 5\log_{10}(235) = 11.86\ \mathrm{mag}`$ (`3.85 mag`, or `~34.5×`, fainter than Orion!). At Carina's distance, Roman's `25.3 AB` reach corresponds to $`M_{\rm F213} \approx 13.4\ \mathrm{AB}`$ (`~11–12` behind $`A_V = 10\text{--}20\ \mathrm{mag}`$), easily detecting embedded Class I protostars and young brown dwarfs down to `~20–75 M_Jup` (`CAR-VLM-01, 02, 07, 09`).
+> - **Carina / NGC 3324 ($`d = 2{,}350\ \mathrm{pc}`$):** $`\mu_{\rm Carina} = 5\log_{10}(2350/10) = 5\log_{10}(235) = 11.86\ \mathrm{mag}`$ (`3.85 mag`, or `~34.5×`, fainter than Orion!). At Carina's distance, Roman's `25.3 AB` reach corresponds to $`M_{\rm F213} \approx 13.4\ \mathrm{AB}`$ (`~11–12` behind $`A_V = 10\text{–}20\ \mathrm{mag}`$), easily detecting embedded Class I protostars and young brown dwarfs down to `~20–75 M_Jup` (`CAR-VLM-01, 02, 07, 09`).
 
 ---
 

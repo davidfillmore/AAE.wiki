@@ -55,7 +55,7 @@ Primary aperture diameter $`D = 2.36\ \mathrm{m}`$; native SCA detector pixel sc
 | **`F062`** | `0.620` | `0.480 – 0.760` | `0.066″` | Optical continuum, **`Hα` (`0.6565 μm`)** ionization fronts & Herbig–Haro bow shocks |
 | **`F087`** | `0.869` | `0.760 – 0.977` | `0.093″` | Red optical / far-red continuum; high-leverage dust $`R_V`$ anchor |
 | **`F106`** | `1.060` | `0.927 – 1.192` | `0.113″` | $`Y`$-band; short-wavelength anchor for substellar & YSO colors |
-| **`F129`** | `1.293` | `1.131 – 1.454` | `0.138″` | $`J`$-band; penetrates $`A_V \sim 10\text{--}20\ \mathrm{mag}`$ dust walls |
+| **`F129`** | `1.293` | `1.131 – 1.454` | `0.138″` | $`J`$-band; penetrates $`A_V \sim 10\text{–}20\ \mathrm{mag}`$ dust walls |
 | **`F146`** | `1.464` | `0.927 – 2.000` | `0.156″` | Ultra-wide survey band; straddles the `1.4 μm` $`\mathrm{H}_2\mathrm{O}`$ steam trough |
 | **`F158`** | `1.577` | `1.380 – 1.774` | `0.168″` | $`H`$-band; clean photospheric peak of cool brown dwarfs & embedded YSOs |
 | **`F184`** | `1.842` | `1.683 – 2.000` | `0.196″` | Narrower $`H/K`$ bridge; captures **`Paα` (`1.8756 μm`)** PDR rims & `1.9 μm` $`\mathrm{H}_2\mathrm{O}`$ |

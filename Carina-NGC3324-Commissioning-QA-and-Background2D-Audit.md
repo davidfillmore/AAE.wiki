@@ -16,10 +16,10 @@ Comparing **Carina `PID 1059`** (observed 23 Oct 2026, reference file `roman_wfi
 
 Benchmarked against `7,135` Preibisch et al. (2014) VLT/HAWK-I stars and `916` color-controlled Gaia DR3 stars (binned on Roman magnitude to avoid Eddington bias on shallower ground catalogs), all four anchor bands (`F062, F129, F158, F213`) exhibit a mild `+0.10–+0.15 mag` bump across `16.5–19.0 AB` tracing `RomanCAL`'s inverse-variance weight / PSF core transition, before settling onto a clean, flat faint plateau (`19–21.5 AB`):
 
-- `F062 − Gaia G_AB` (`19–21.5`, $N = 916$): **`+0.255 ± 0.114 mag`**
-- `F129 − HAWK-I` (`19–21.5`, $N = 4,539$): **`+0.205 ± 0.235 mag`**
-- `F158 − HAWK-I` (`19–21.5`, $N = 4,026$): **`+0.128 ± 0.222 mag`**
-- `F213 − HAWK-I` (`19–21.5`, $N = 3,807$): **`+0.125 ± 0.224 mag`**
+- `F062 − Gaia G_AB` (`19–21.5`, $`N = 916`$): **`+0.255 ± 0.114 mag`**
+- `F129 − HAWK-I` (`19–21.5`, $`N = 4,539`$): **`+0.205 ± 0.235 mag`**
+- `F158 − HAWK-I` (`19–21.5`, $`N = 4,026`$): **`+0.128 ± 0.222 mag`**
+- `F213 − HAWK-I` (`19–21.5`, $`N = 3,807`$): **`+0.125 ± 0.224 mag`**
 - Differential NIR color zero points (`N = 3,726`): `d(F129 − F158) = +0.058 mag`, **`d(F158 − F213) = -0.008 mag`**.
 
 ![8-Band Completeness, photom_0098 ZP Audit & PSF Sharpness](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/carina_ngc3324/outputs/figures/fig02_carina_photometry_and_zp_audit.png)

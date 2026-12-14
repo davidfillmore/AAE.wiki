@@ -38,7 +38,7 @@ When mid-infrared Spitzer or WISE photometry (`2–24 μm`) is available, YSOs a
 
 **Equation label:** `AAE-T4-1`
 ```math
-\alpha_{\mathrm{IR}} \equiv \frac{\mathrm{d}\log_{10}(\lambda F_\lambda)}{\mathrm{d}\log_{10}\lambda} \quad (2.2\text{--}24\ \mu\mathrm{m}):
+\alpha_{\mathrm{IR}} \equiv \frac{\mathrm{d}\log_{10}(\lambda F_\lambda)}{\mathrm{d}\log_{10}\lambda} \quad (2.2\text{–}24\ \mu\mathrm{m}):
 \qquad
 \begin{cases}
 \alpha_{\mathrm{IR}} > +0.3 & \text{Class I (envelope)}, \\
@@ -112,7 +112,7 @@ Eliminating $`R = (3M / (4\pi \rho))^{1/3}`$ and solving for the critical **Jean
 M_{\mathrm{J}} = \left(\frac{5 k_{\rm B} T}{G \mu m_{\rm H}}\right)^{3/2}\left(\frac{3}{4\pi \rho}\right)^{1/2}, \qquad R_{\mathrm{J}} = \left(\frac{15 k_{\rm B} T}{4\pi G \mu m_{\rm H} \rho}\right)^{1/2}.
 ```
 
-*Physical takeaway for triggered star formation:* Notice the scaling **$`M_{\rm J} \propto T^{3/2} \rho^{-1/2}`$**! When an expanding H II shock compresses a cold `15 K` molecular rim by a factor of `10–30×` in density $`\rho`$ (while dust cooling holds $`T \approx 15\text{--}20\ \mathrm{K}`$), **$`M_{\rm J}`$ plunges by $`3\text{--}5\times`$**, tipping quiescent cores into immediate gravitational collapse!
+*Physical takeaway for triggered star formation:* Notice the scaling **$`M_{\rm J} \propto T^{3/2} \rho^{-1/2}`$**! When an expanding H II shock compresses a cold `15 K` molecular rim by a factor of `10–30×` in density $`\rho`$ (while dust cooling holds $`T \approx 15\text{–}20\ \mathrm{K}`$), **$`M_{\rm J}`$ plunges by $`3\text{–}5\times`$**, tipping quiescent cores into immediate gravitational collapse!
 
 **Step 3 — Exact Free-Fall Timescale $`t_{\rm ff}`$ via Kepler's Third Law.** Once pressure support fails ($`M \gg M_{\rm J}`$), a test particle on the outer shell at initial radius $`R`$ falls radially toward the center under enclosed mass $`M`$ — which is mathematically a **degenerate Keplerian ellipse** of eccentricity $`e = 1`$ and semi-major axis $`a = R/2`$! Reaching the center takes exactly **half** one orbital period $`P = 2\pi\sqrt{a^3 / (GM)}`$:
 
@@ -185,9 +185,9 @@ R(t) = R_S \left(1 + \frac{7}{4}\,\frac{c_i t}{R_S}\right)^{4/7}.
 ```
 
 > **Worked Example 4B — Age & Scale of Carina's Gum 31 Cavity:**
-> For an O6V star like `HD 92206` ($`Q_{\rm H} \approx 10^{49}\ \mathrm{s^{-1}}`$) born in a $`n_{\rm H} = 10^3\ \mathrm{cm^{-3}}`$ molecular cloud, `AAE-T4-12` gives an initial Strömgren radius $`R_S = 0.68\ \mathrm{pc}`$. After just $`t = 1.0\ \mathrm{Myr}`$, `AAE-T4-14` expands the cavity to $`R \approx 5.0\ \mathrm{pc}`$ (`~2.5–4 pc` in denser $`n_{\rm H} \sim 2\text{--}3\times 10^3\ \mathrm{cm^{-3}}`$ gas), matching the observed `~2.5–3 pc` radius of the Gum 31 cavity from `HD 92206` out to the Cosmic Cliffs wall — and sweeping up a compressed neutral shell that triggers the sequential Chandra → Gaia → Class II → Class I age wave we measured!
+> For an O6V star like `HD 92206` ($`Q_{\rm H} \approx 10^{49}\ \mathrm{s^{-1}}`$) born in a $`n_{\rm H} = 10^3\ \mathrm{cm^{-3}}`$ molecular cloud, `AAE-T4-12` gives an initial Strömgren radius $`R_S = 0.68\ \mathrm{pc}`$. After just $`t = 1.0\ \mathrm{Myr}`$, `AAE-T4-14` expands the cavity to $`R \approx 5.0\ \mathrm{pc}`$ (`~2.5–4 pc` in denser $`n_{\rm H} \sim 2\text{–}3\times 10^3\ \mathrm{cm^{-3}}`$ gas), matching the observed `~2.5–3 pc` radius of the Gum 31 cavity from `HD 92206` out to the Cosmic Cliffs wall — and sweeping up a compressed neutral shell that triggers the sequential Chandra → Gaia → Class II → Class I age wave we measured!
 
-**Step 3 — External FUV Photoevaporation of Proplyds (Orion).** Inside the cavity near $`\theta^1`$ Ori C, far-UV (`6–13.6 eV`) photons heat the outer surface of a star's protoplanetary disk to $`T_{\rm PDR} \sim 10^3\ \mathrm{K}`$ (sound speed $`c_s \approx 3\ \mathrm{km\,s^{-1}}`$). Wherever the disk radius exceeds the gravitational binding radius $`r_g = G M_* / c_s^2`$ (`~50 AU` for a `0.5 M_sun` star), heated gas escapes freely in a thermal wind at rate $`\dot{M}_{\rm pe} \sim 4\pi r_d^2 \rho_{\rm base} c_s \propto r_d^{3/2} \sim 10^{-7}\text{--}10^{-6}\ M_\odot\,\mathrm{yr^{-1}}`$ (Johnstone, Hollenbach & Bally 1998). A typical `0.01 M_sun` disk within `0.20 pc` of $`\theta^1`$ Ori C therefore evaporates in $`\tau_{\rm disk} \sim M_d / \dot{M}_{\rm pe} \lesssim 0.1\text{--}0.5\ \mathrm{Myr}`$ — quantitatively explaining why Orion's inner NIR disk fraction collapses from **`33.6%`** ($`r \ge 0.35\ \mathrm{pc}`$) to **`9.1%`** ($`r < 0.20\ \mathrm{pc}`$, $`p = 0.0016`$)!
+**Step 3 — External FUV Photoevaporation of Proplyds (Orion).** Inside the cavity near $`\theta^1`$ Ori C, far-UV (`6–13.6 eV`) photons heat the outer surface of a star's protoplanetary disk to $`T_{\rm PDR} \sim 10^3\ \mathrm{K}`$ (sound speed $`c_s \approx 3\ \mathrm{km\,s^{-1}}`$). Wherever the disk radius exceeds the gravitational binding radius $`r_g = G M_* / c_s^2`$ (`~50 AU` for a `0.5 M_sun` star), heated gas escapes freely in a thermal wind at rate $`\dot{M}_{\rm pe} \sim 4\pi r_d^2 \rho_{\rm base} c_s \propto r_d^{3/2} \sim 10^{-7}\text{–}10^{-6}\ M_\odot\,\mathrm{yr^{-1}}`$ (Johnstone, Hollenbach & Bally 1998). A typical `0.01 M_sun` disk within `0.20 pc` of $`\theta^1`$ Ori C therefore evaporates in $`\tau_{\rm disk} \sim M_d / \dot{M}_{\rm pe} \lesssim 0.1\text{–}0.5\ \mathrm{Myr}`$ — quantitatively explaining why Orion's inner NIR disk fraction collapses from **`33.6%`** ($`r \ge 0.35\ \mathrm{pc}`$) to **`9.1%`** ($`r < 0.20\ \mathrm{pc}`$, $`p = 0.0016`$)!
 
 ---
 

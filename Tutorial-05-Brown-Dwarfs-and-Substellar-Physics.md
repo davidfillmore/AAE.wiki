@@ -30,18 +30,23 @@ Hot stars (`> 4,000 K`) are too hot for molecules to survive, so their spectra r
 ### 2.1 The Three Fundamental Stellar Timescales
 Every contracting protostar or star obeys a strict hierarchy of three timescales:
 
-1. **Dynamical (free-fall) timescale** (time to respond to a pressure imbalance):
-   ```math
-   t_{\mathrm{dyn}} \sim \sqrt{\frac{R^3}{G M}} \quad (\approx 27\ \mathrm{min}\text{ for the Sun}).
-   ```
-2. **Kelvin–Helmholtz (thermal contraction) timescale** (time to radiate away gravitational binding energy $`|U| \sim G M^2 / R`$ at luminosity $`L`$):
-   ```math
-   t_{\mathrm{KH}} = \frac{|U|}{2 L} \sim \frac{G M^2}{R L} \quad (\approx 10\text{--}30\ \mathrm{Myr}\text{ for the Sun}).
-   ```
-3. **Nuclear main-sequence timescale** (burning core hydrogen mass fraction $`f_c \approx 0.10`$ at radiative efficiency $`\eta \approx 0.007`$, converting $`4\,{}^{1}\mathrm{H} \to {}^{4}\mathrm{He}`$):
-   ```math
-   t_{\mathrm{nuc}} = \frac{\eta f_c M c^2}{L} \quad (\approx 10\ \mathrm{Gyr}\text{ for the Sun}).
-   ```
+**1. Dynamical (free-fall) timescale** (time to respond to a mechanical pressure imbalance):
+
+```math
+t_{\mathrm{dyn}} \sim \sqrt{\frac{R^3}{G M}} \quad (\approx 27\ \mathrm{min}\text{ for the Sun}).
+```
+
+**2. Kelvin–Helmholtz (thermal contraction) timescale** (time to radiate away gravitational binding energy $`|U| \sim G M^2 / R`$ at luminosity $`L`$):
+
+```math
+t_{\mathrm{KH}} = \frac{|U|}{2 L} \sim \frac{G M^2}{R L} \quad (\approx 10\text{–}30\ \mathrm{Myr}\text{ for the Sun}).
+```
+
+**3. Nuclear main-sequence timescale** (burning core hydrogen mass fraction $`f_c \approx 0.10`$ at radiative efficiency $`\eta \approx 0.007`$, converting $`4\,{}^{1}\mathrm{H} \to {}^{4}\mathrm{He}`$):
+
+```math
+t_{\mathrm{nuc}} = \frac{\eta f_c M c^2}{L} \quad (\approx 10\ \mathrm{Gyr}\text{ for the Sun}).
+```
 
 Because $`t_{\rm dyn} \ll t_{\rm KH}`$, contracting protostars and brown dwarfs evolve in quasi-static **hydrostatic equilibrium** at every instant!
 
@@ -57,20 +62,24 @@ Honaker, Gizis & Rothermich et al. (2026; `arXiv:2612.08216`) calibrated synthet
 ```
 
 > **Worked Example 5A — Spectral Typing an Orion Young PMO:**
-> For a `1–2 Myr` young `L3` planetary-mass object ($`s = 13`$, mass $`\sim 5\text{--}7\,M_{\rm Jup}`$):
+> For a `1–2 Myr` young `L3` planetary-mass object ($`s = 13`$, mass $`\sim 5\text{–}7\,M_{\rm Jup}`$):
 > - `AAE-T5-1` predicts intrinsic Roman colors $`(F158 - F213)_0 = -0.4991 + 0.06793(13) = +0.384\ \mathrm{mag}`$ and $`(F106 - F158)_0 = -1.6614 + 4.3737 - 1.5976 = +1.115\ \mathrm{mag}`$.
 > - Across `12` disk-free `JWST/NIRSpec` spectroscopically typed ONC brown dwarfs (`M6.5–L2`), our in-flight Roman `PID 1083` measurements matched `AAE-T5-1` to **`+0.081 ± 0.104 mag`** after VLT/HAWK-I zero-point anchoring — validating the theoretical polynomial to within `0.008 mag` of its published synthetic scatter!
 
 ### 2.3 Exact Non-Parametric Statistical Tests Used in Our AAE Studies
 Because astrophysical distributions (extinctions, disk excesses, radial distances) are rarely Gaussian, we rely on exact distribution-free tests:
-- **Fisher's Exact Test ($`2 \times 2`$ Contingency Table):** Given counts $`(a, b; c, d)`$ with fixed row/column totals ($`N = a+b+c+d`$), the exact hypergeometric probability of observing table $`(a, b; c, d)`$ under the null hypothesis of independence is:
-  ```math
-  P(a) = \frac{\binom{a+b}{a}\binom{c+d}{c}}{\binom{N}{a+c}}.
-  ```
-  Summing $`P`$ over all tables at least as extreme gave **`p = 0.0016`** for Orion's Trapezium disk drop (`4/44 = 9.1%` vs. `46/137 = 33.6%`).
+
+**Fisher's Exact Test ($`2 \times 2`$ Contingency Table):** Given counts $`(a, b; c, d)`$ with fixed row/column totals ($`N = a+b+c+d`$), the exact hypergeometric probability of observing table $`(a, b; c, d)`$ under the null hypothesis of independence is:
+
+```math
+P(a) = \frac{\binom{a+b}{a}\binom{c+d}{c}}{\binom{N}{a+c}}.
+```
+
+Summing $`P`$ over all tables at least as extreme gave **`p = 0.0016`** for Orion's Trapezium disk drop (`4/44 = 9.1%` vs. `46/137 = 33.6%`).
+
 - **Spearman Rank Correlation $`\rho_S`$:** Evaluates the Pearson correlation between the *ranks* of two variables, testing any monotonic relationship without assuming linearity (Orion disk excess vs. projected radius: $`\rho_S = +0.276, p = 3.9 \times 10^{-6}`$).
 - **Mann–Whitney $`U`$ Test:** Tests whether one sample is stochastically shifted relative to another by ranking all pooled observations (Carina Class I vs. Gaia DR3 spatial shift across $`d_{\rm front}`$: **`p = 2.3 × 10⁻¹⁵`**!).
-- **Poisson Counting Error & Extragalactic Contamination Caveat:** A zone containing $`N`$ independent YSOs over area $`A`$ has surface density $`\Sigma = N/A \pm \sqrt{N}/A`$. Crucially, at faint `F213 = 22–24 AB`, compact dusty starburst galaxies at redshifts $`z \sim 1\text{--}3`$ can look PSF-like and red — which is why all photometric PMO candidates require spectroscopic (`1.4 μm` $`\mathrm{H}_2\mathrm{O}`$ / `Roman G150` / `JWST NIRSpec`) or multi-epoch proper-motion confirmation!
+- **Poisson Counting Error & Extragalactic Contamination Caveat:** A zone containing $`N`$ independent YSOs over area $`A`$ has surface density $`\Sigma = N/A \pm \sqrt{N}/A`$. Crucially, at faint `F213 = 22–24 AB`, compact dusty starburst galaxies at redshifts $`z \sim 1\text{–}3`$ can look PSF-like and red — which is why all photometric PMO candidates require spectroscopic (`1.4 μm` $`\mathrm{H}_2\mathrm{O}`$ / `Roman G150` / `JWST NIRSpec`) or multi-epoch proper-motion confirmation!
 
 ---
 
@@ -159,7 +168,7 @@ T_{c,\max}(M) = \frac{A^2}{4 B}\,M^{4/3} = \frac{5}{4(3\pi^2)^{2/3}}\left(\frac{
 - Using pure fundamental constants ($`\mu = 0.61`$, $`\mu_e = 1.17`$, $`W_{3/2} = 0.770`$, $`C_\rho = 1.430`$), the simple additive equation of state `AAE-T5-10` already predicts $`T_{c,\max} \approx 2.0\text{ MK}`$ at $`0.075\,M_\odot`$ and reaches the `3.0 MK` proton–proton fusion ignition threshold at **`~0.10 M_sun`**.
 - Refining `AAE-T5-6` by replacing the double-counted additive sum with the exact Fermi–Dirac integral $`F_{3/2}(\eta)`$ for partially degenerate electrons (plus electrostatic Coulomb ion–electron screening, which reduces pressure by `~15–25%` and allows the core to contract to $`R \approx 0.085\,R_\odot`$) refines `AAE-T5-10` cleanly to the modern benchmark values (Kumar 1963; Burrows & Liebert 1993; Chabrier & Baraffe 2000):
   - **Hydrogen-Burning Minimum Mass ($`T_{\rm ign,H} \approx 3 \times 10^6\ \mathrm{K}`$):** **`M_HBL ≈ 0.075 M_sun ≈ 78 M_Jup`** (solar metallicity).
-  - **Deuterium-Burning Limit ($`{}^{2}\mathrm{H} + p \to {}^{3}\mathrm{He} + \gamma`$, $`T_{\rm ign,D} \approx 5\text{--}8 \times 10^5\ \mathrm{K}`$):** **`M_DBL ≈ 0.0124 M_sun ≈ 13 M_Jup`** — the conventional boundary separating brown dwarfs from **planetary-mass objects (PMOs)**!
+  - **Deuterium-Burning Limit ($`{}^{2}\mathrm{H} + p \to {}^{3}\mathrm{He} + \gamma`$, $`T_{\rm ign,D} \approx 5\text{–}8 \times 10^5\ \mathrm{K}`$):** **`M_DBL ≈ 0.0124 M_sun ≈ 13 M_Jup`** — the conventional boundary separating brown dwarfs from **planetary-mass objects (PMOs)**!
 
 ---
 

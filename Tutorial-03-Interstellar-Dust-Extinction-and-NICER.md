@@ -132,7 +132,7 @@ Q_{\mathrm{sca}}(x) = \frac{8}{3}\,x^4 \left|\frac{m^2 - 1}{m^2 + 2}\right|^2 \p
 
    Note that **absorption ($`\propto \lambda^{-1}`$) actually dominates over Rayleigh scattering ($`\propto \lambda^{-4}`$)** in the far-IR whenever $`k > 0`$, while scattering rises brutally at short optical/UV wavelengths!
 
-2. **Intermediate / Mie Resonance Regime ($`x \sim 1`$, i.e., $`a \sim \lambda / 2\pi \sim 0.05\text{--}0.25\ \mu\mathrm{m}`$):**
+2. **Intermediate / Mie Resonance Regime ($`x \sim 1`$, i.e., $`a \sim \lambda / 2\pi \sim 0.05\text{–}0.25\ \mu\mathrm{m}`$):**
    Higher multipole moments interfere, and integrating $`Q_{\rm ext}(x)\,\pi a^2`$ over the interstellar **Mathis–Rumpl–Nordsieck (MRN)** grain-size distribution $`\mathrm{d}n/\mathrm{d}a \propto a^{-3.5}`$ ($`a_{\min} \approx 0.005\ \mu\mathrm{m}`$ to $`a_{\max} \approx 0.25\ \mu\mathrm{m}`$) yields a smooth extinction law $`A_\lambda \propto \lambda^{-1}`$ in the optical and $`\lambda^{-1.8\text{ to }-2.0}`$ in the NIR — precisely reproducing Carina's observed `α = 1.90` and `R_V = 3.05`!
 
 3. **Large-Grain / Geometric-Optics Regime ($`x \gg 1`$, i.e., $`a \gg \lambda / 2\pi`$):**
@@ -174,10 +174,7 @@ Model the star's observed color vector $`\mathbf{c} \in \mathbb{R}^N`$ as:
 where $`\mathbf{k} \in \mathbb{R}^N`$ is the known reddening vector ($`k_j = (A_{\lambda_{j,1}} - A_{\lambda_{j,2}})/A_V`$), $`\mathbf{c}^{\rm int}`$ has control-field mean $`\bar{\mathbf{c}}_0`$ and intrinsic stellar covariance matrix $`\mathbf{C}^{\rm int}`$, and $`\boldsymbol{\epsilon}`$ has photometric error covariance matrix $`\mathbf{C}^{\rm phot}`$ (note that **adjacent colors share a common filter**, e.g. `F158` appears in both `F129−F158` and `F158−F184`, producing negative off-diagonal covariances $`C^{\rm phot}_{j,j+1} = -\sigma_{m}^2`$!). Define the total covariance matrix $`\mathbf{C} \equiv \mathbf{C}^{\rm int} + \mathbf{C}^{\rm phot}`$ (symmetric positive-definite).
 
 We seek a linear estimator $`\hat{A}_V = a + \mathbf{b}^T \mathbf{c}`$ that is:
-1. **Unbiased** for all $`A_V`$: $`\mathbb{E}[\hat{A}_V] = a + \mathbf{b}^T \bar{\mathbf{c}}_0 + (\mathbf{b}^T \mathbf{k}) A_V \equiv A_V`$, which enforces two exact constraints:
-   ```math
-   \mathbf{b}^T \mathbf{k} = 1, \qquad a = -\mathbf{b}^T \bar{\mathbf{c}}_0.
-   ```
+1. **Unbiased** for all $`A_V`$: $`\mathbb{E}[\hat{A}_V] = a + \mathbf{b}^T \bar{\mathbf{c}}_0 + (\mathbf{b}^T \mathbf{k}) A_V \equiv A_V`$, which enforces two exact constraints: $`\mathbf{b}^T \mathbf{k} = 1`$ and $`a = -\mathbf{b}^T \bar{\mathbf{c}}_0`$.
 2. **Minimum variance:** Minimize $`\mathrm{Var}(\hat{A}_V) = \mathbf{b}^T \mathbf{C} \mathbf{b}`$ subject to $`\mathbf{b}^T \mathbf{k} = 1`$.
 
 Form the Lagrangian with scalar multiplier $`\lambda`$:
@@ -211,7 +208,7 @@ To build a continuous 2D extinction map at angular position $`\boldsymbol{\theta
 ---
 
 ### 3.5 Converting a 2D Extinction Map to Total Molecular Cloud Mass
-Because dust and gas are well mixed in molecular clouds, hydrogen column density $`N_{\rm H} \equiv N(\mathrm{H\,\textsc{i}}) + 2 N(\mathrm{H}_2)`$ scales linearly with visual extinction via the empirical Milky Way dust-to-gas ratio $`N_{\rm H} / A_V \approx 2.0 \times 10^{21}\ \mathrm{cm^{-2}\,mag^{-1}}`$ (Bohlin et al. 1978; Güver & Özel 2009). Accounting for solar helium and metals ($`X \approx 0.73`$, mean mass per H nucleon $`\mu_{\rm H} \approx 1.37\,m_{\rm H}`$), the gas mass surface density per magnitude of cloud extinction is:
+Because dust and gas are well mixed in molecular clouds, hydrogen column density $`N_{\rm H} \equiv N(\mathrm{H\,I}) + 2 N(\mathrm{H}_2)`$ scales linearly with visual extinction via the empirical Milky Way dust-to-gas ratio $`N_{\rm H} / A_V \approx 2.0 \times 10^{21}\ \mathrm{cm^{-2}\,mag^{-1}}`$ (Bohlin et al. 1978; Güver & Özel 2009). Accounting for solar helium and metals ($`X \approx 0.73`$, mean mass per H nucleon $`\mu_{\rm H} \approx 1.37\,m_{\rm H}`$), the gas mass surface density per magnitude of cloud extinction is:
 
 **Equation label:** `AAE-T3-17`
 ```math
