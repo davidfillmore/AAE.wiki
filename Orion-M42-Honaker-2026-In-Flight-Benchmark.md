@@ -21,7 +21,7 @@ Cross-matching our `3,261`-star clean Roman catalog against Luhman (2024, `J/AJ/
 - **JuMBO Components (`table_3`):** **`57 / 64` (`89.1%`)** recovered at **`29.2 mas`** median separation.
 - **JWST/NIRSpec Confirmed Brown Dwarfs:** **`15 / 22` (`68.2%`)** recovered at **`29.4 mas`** median separation.
 
-[![Literature and JWST Cross-Match Validation](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/orion_m42/outputs/figures/fig09_literature_crossmatch_validation.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@9bdb628/roman/orion_m42/outputs/figures/fig09_literature_crossmatch_validation.svg)
+[![Literature and JWST Cross-Match Validation](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/orion_m42/outputs/figures/fig09_literature_crossmatch_validation.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@16ff781/roman/orion_m42/outputs/figures/fig09_literature_crossmatch_validation.svg)
 
 ---
 
@@ -37,7 +37,7 @@ Using `22` clean, disk-free spectroscopically typed ONC brown dwarfs (`12` `JWST
 
 **Result:** In-flight Roman `F158 − F213` tracks Honaker+2026's young polynomial slope tightly, with **`MAD = 0.104 mag`** matching Honaker+2026's published synthetic scatter (`0.112 mag`) to `0.008 mag`, and zero systematic bias (`+0.03` to `+0.08 mag`, $`<1\sigma`$) once anchored to VLT/HAWK-I!
 
-[![First In-Flight Benchmark of Honaker+2026 and Substellar H-R Diagram](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/orion_m42/outputs/figures/fig11_honaker26_spectral_typing.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@9bdb628/roman/orion_m42/outputs/figures/fig11_honaker26_spectral_typing.svg)
+[![First In-Flight Benchmark of Honaker+2026 and Substellar H-R Diagram](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/orion_m42/outputs/figures/fig11_honaker26_spectral_typing.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@16ff781/roman/orion_m42/outputs/figures/fig11_honaker26_spectral_typing.svg)
 
 ---
 
