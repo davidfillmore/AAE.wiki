@@ -1,5 +1,7 @@
 # Master Catalog of 107 Brand-New Roman-Only Orion Nebula (`M42` / `PID 1083`) Substellar Candidates
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25174034.svg)](https://doi.org/10.5281/zenodo.25174034)
+
 > **Source Data:** Nancy Grace Roman Space Telescope WFI First Images Commissioning Data (`PID 1083`, 8 Oct 2026, `RomanCAL 1.2.0`), Gaia DR3-anchored astrometry (`~31 mas` median vs Gaia DR3, `~27–34 mas` vs JWST Luhman 2024).
 > **Novelty Verification:** Zero prior counterparts within `0.50″` across 10 VizieR Orion catalogs (`JWST/NIRCam` Luhman 2024, `JWST/NIRSpec` Luhman+2024, `VLT/HAWK-I` Drass+2016, `VISION VISTA`, `COUP` Chandra, `Ricci+2008`, `Robberto+2013` HST, `Spitzer` Megeath+2012, `MLLA`, `HC2000`) and `4,022` SIMBAD objects.
 > **Photometric Scale:** Native `RomanCAL 1.2.0` AB magnitudes are reported alongside VLT/HAWK-I commissioning zero-point-anchored `F213_zp` (`F213 − 0.45` mag). Spectral types follow **Honaker, Gizis & Rothermich et al. (2026; `arXiv:2612.08216`)** with independent Phase 3 NICER cloud extinction priors (`R_V = 5.5`).

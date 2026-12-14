@@ -2,6 +2,7 @@
 
 - **[Home](Home)**
 - **[Repository on GitHub](https://github.com/davidfillmore/AAE)**
+- **DOI:** [`10.5281/zenodo.25174034`](https://doi.org/10.5281/zenodo.25174034)
 
 ---
 

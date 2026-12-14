@@ -1,5 +1,7 @@
 # Amateur Astronomy Explorations (`AAE`) Wiki
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25174034.svg)](https://doi.org/10.5281/zenodo.25174034)
+
 Welcome to the illustrated atlas and technical notes for **Amateur Astronomy Explorations ([davidfillmore/AAE](https://github.com/davidfillmore/AAE))** — an open-science repository of reproducible astrophysics analyses, catalogs, and cutout atlases built from public space-telescope data.
 
 ---
