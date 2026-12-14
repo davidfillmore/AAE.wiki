@@ -1,8 +1,19 @@
 ### Amateur Astronomy Explorations
 
 - **[Home](Home)**
+- **[Astrophysics Tutorial Series](Astrophysics-Tutorial-Index)**
 - **[Repository on GitHub](https://github.com/davidfillmore/AAE)**
 - **DOI:** [`10.5281/zenodo.25174034`](https://doi.org/10.5281/zenodo.25174034)
+
+---
+
+### Astrophysics Tutorials
+- **[Tutorial Index & Constants](Astrophysics-Tutorial-Index)**
+- [1. Light, Magnitudes & Photometry](Tutorial-01-Light-Magnitudes-and-Photometry)
+- [2. Detectors, PSFs, S/N & Astrometry](Tutorial-02-Detectors-PSF-SNR-and-Astrometry)
+- [3. Interstellar Dust, R_V & NICER](Tutorial-03-Interstellar-Dust-Extinction-and-NICER)
+- [4. Star Formation, YSOs & Feedback](Tutorial-04-Star-Formation-YSOs-and-Feedback)
+- [5. Brown Dwarfs & Substellar Physics](Tutorial-05-Brown-Dwarfs-and-Substellar-Physics)
 
 ---
 

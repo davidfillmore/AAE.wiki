@@ -4,6 +4,8 @@
 
 Welcome to the illustrated atlas and technical notes for **Amateur Astronomy Explorations ([davidfillmore/AAE](https://github.com/davidfillmore/AAE))** — an open-science repository of reproducible astrophysics analyses, catalogs, and cutout atlases built from public space-telescope data.
 
+> **New to observational astrophysics or want the complete math behind our methods?** Start with our five-part **[Astrophysics & Observational Methods Tutorial Series](Astrophysics-Tutorial-Index)** — progressing from intuitive amateur concepts through worked Roman Space Telescope examples to complete undergraduate derivations with original vector diagrams.
+
 ---
 
 ## Study #2 — Carina Nebula Complex / NGC 3324 ("Cosmic Cliffs", Roman `PID 1059`)
@@ -38,6 +40,12 @@ Analyzed from Roman WFI First Images (`PID 1083`, PI: C. Hedges, observed 8 Oct 
 
 | Study | Wiki Page | Contents |
 |---|---|---|
+| **Tutorials** | **[Astrophysics Tutorial Index](Astrophysics-Tutorial-Index)** | 5-part progression (Amateur → Advanced Undergrad) + constants & Roman WFI filter guide |
+| **Tutorials** | **[1. Light, Magnitudes & Photometry](Tutorial-01-Light-Magnitudes-and-Photometry)** | AB magnitudes, distance modulus, Planck blackbody, Wien & Stefan–Boltzmann derivations |
+| **Tutorials** | **[2. Detectors, PSFs, S/N & Astrometry](Tutorial-02-Detectors-PSF-SNR-and-Astrometry)** | Airy diffraction, CCD S/N, optimal aperture ($`R_{\rm opt}=0.673\,\mathrm{FWHM}`$), local sky annuli, Gaia PM |
+| **Tutorials** | **[3. Interstellar Dust, $`R_V`$ & NICER](Tutorial-03-Interstellar-Dust-Extinction-and-NICER)** | Radiative transfer, Rayleigh/Mie grain growth, Malmquist/dilution traps, NICER derivation |
+| **Tutorials** | **[4. Star Formation, YSOs & Feedback](Tutorial-04-Star-Formation-YSOs-and-Feedback)** | Jeans mass, disk $`T\propto r^{-3/4}`$ SEDs, reddening-free $`Q`$, Strömgren/Spitzer H II feedback |
+| **Tutorials** | **[5. Brown Dwarfs & Substellar Physics](Tutorial-05-Brown-Dwarfs-and-Substellar-Physics)** | Electron degeneracy & $`0.075\,M_\odot`$ H-burning limit, $`t^{-5/4}`$ cooling, Honaker+2026 colors |
 | **Carina (`PID 1059`)** | **[Cosmic Cliffs Overview](Carina-NGC3324-Cosmic-Cliffs-Overview)** | 7-band $R_V=3.05$ extinction law, `15″` NICER map, triple-telescope triggered SF |
 | **Carina (`PID 1059`)** | **[Commissioning & Background2D Audit](Carina-NGC3324-Commissioning-QA-and-Background2D-Audit)** | `photom_0098` vs `photom_0097` audit & `Background2D` dark-pillar `F184` fix |
 | **Carina (`PID 1059`)** | **[29-Source Master Discovery Catalog](Carina-NGC3324-Master-Discovery-Catalog)** | 16 Class I protostars, 4 JWST MHO outflow hosts, 9 VLM/substellar disk YSOs |
