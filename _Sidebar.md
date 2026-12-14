@@ -6,7 +6,15 @@
 
 ---
 
-### Orion Nebula (`M42` / Roman `PID 1083`)
+### Carina / NGC 3324 (`PID 1059`)
+- [Overview: 7-Band Dust Law & Triggered SF](Carina-NGC3324-Cosmic-Cliffs-Overview)
+- [Commissioning QA & Background2D Audit](Carina-NGC3324-Commissioning-QA-and-Background2D-Audit)
+- **[29-Source Master Discovery Catalog](Carina-NGC3324-Master-Discovery-Catalog)**
+- **[Outflow Close-Ups & Visual Galleries](Carina-NGC3324-Visual-Vetting-Galleries)**
+
+---
+
+### Orion Nebula (`M42` / `PID 1083`)
 - [Overview: Feedback, Dust & Substellar Hunt](Orion-M42-Roman-First-Images-Overview)
 - [Commissioning QA & Zero-Point Audit](Orion-M42-Commissioning-QA-and-Zero-Point-Audit)
 - [Honaker+2026 In-Flight Benchmark](Orion-M42-Honaker-2026-In-Flight-Benchmark)
@@ -16,7 +24,8 @@
 ---
 
 ### Direct Downloads
-- [107-Candidate Master CSV](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/orion_m42/outputs/tables/orion_m42_new_roman_substellar_catalog_107.csv)
-- [30 Vetted Young L0–L6 PMOs CSV](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/orion_m42/outputs/tables/phase7_young_L_pmo_30_vetted.csv)
-- [30 Vetted F106-Dropout PMOs CSV](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/orion_m42/outputs/tables/phase8_f106drop_red_pmo_30_vetted.csv)
-- [Interactive Walkthrough Notebook](https://github.com/davidfillmore/AAE/blob/main/roman/orion_m42/orion_m42_walkthrough.ipynb)
+- [Carina 29 Vetted Discoveries CSV](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/carina_ngc3324/outputs/tables/carina_ngc3324_master_vetted_catalog.csv)
+- [Carina 239 L3-Verified YSOs CSV](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/carina_ngc3324/outputs/tables/carina_ngc3324_yso_8band_full.csv)
+- [Carina Walkthrough Notebook](https://github.com/davidfillmore/AAE/blob/main/roman/carina_ngc3324/carina_ngc3324_walkthrough.ipynb)
+- [Orion 107-Candidate Master CSV](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/orion_m42/outputs/tables/orion_m42_new_roman_substellar_catalog_107.csv)
+- [Orion Walkthrough Notebook](https://github.com/davidfillmore/AAE/blob/main/roman/orion_m42/orion_m42_walkthrough.ipynb)
