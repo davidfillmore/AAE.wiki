@@ -29,23 +29,24 @@ Our automated morphological + color-excess proplyd search within `0.38 pc` of $`
 
 ---
 
-## 2. Independent Roman Detection of Orion Dust Grain Growth ($`R_V = 5.39`$) & 2D NICER Extinction Map
+## 2. Orion Dust Extinction Law ($`R_V \approx 5.4`$) & Adaptive NICER Sightline Map
 
-Across `95` clean disk-free stars outside the Hα-contaminated inner cavity ($`r \ge 0.30\text{ pc}`$), Roman's optical-to-NIR reddening slope `E(F062 − F106) / E(F106 − F213)` is **`1.181 ± 0.094`**, giving **$`R_V = 5.39`$** under Gordon et al. (2023) — within `0.13σ` of Orion's classic $`R_V = 5.5`$ (`1.169`) and **`6.0σ` flatter than standard diffuse Milky Way ISM dust ($`R_V = 3.1`$, `1.749`)**!
+Across `95` clean disk-free stars outside the Hα-contaminated inner cavity ($`r \ge 0.30\text{ pc}`$), iterative $`2.5\sigma`$-clipped **reduced major axis (RMA)** regression on `(F062 − F106)` vs. `(F106 − F213)` yields **`1.181 ± 0.094`** (OLS `0.754`; all-field `N = 119` RMA `1.030 ± 0.069`, OLS `0.726`). Under Gordon et al. (2023), this formal slope maps to **$`R_V = 5.39`$** — consistent with Orion's classic $`R_V = 5.5`$ (`1.169`) and formally `6.0σ` flatter than G23 diffuse Milky Way dust ($`R_V = 3.1`$, `1.749`). Because spectroscopic intrinsic colors are not subtracted individually and `F106` introduces correlated error covariance (`Cov = −σ²_F106`), the formal bootstrap scatter is statistical only and treated as qualitatively consistent with Orion's canonical $`R_V \approx 5.5`$ law pending intrinsic-locus and full-covariance refits ([Valency Review Tracker](Orion-M42-Manuscript-and-Valency-Review)).
 
-An adaptive **NICER 2D extinction map** built from `1,529` disk-free stellar tracers (`median FWHM ≈ 49″`) anti-correlates cleanly with `F062` ionized gas:
+An adaptive **NICER-style 2D sightline extinction map** (`160 × 110` grid, `K = 16` nearest tracers, `σ_loc = max(28″/2.355, 0.75 d_8)`, `median FWHM = 49.3″`, masked `>45″`) built from `1,529` spike-vetoed disk-free tracers (`c_0 = (2.694, 0.220, −0.251)` anchored at the 15th percentile of lightly reddened Gaia ONC members, diagonal `σ_int = (0.45, 0.16, 0.10)`) anti-correlates cleanly with `F062` ionized gas:
 - **Trapezium blister cavity (`083m06x40y57`):** `median A_V = 5.9 mag` (`~2 mag` in front of the Orion Bar, jumping to `7–9.5 mag` behind `r = 0.24 pc`, and up to `43 mag` toward embedded OMC-1 / BN-KL stars).
 - **Dark Bay / Main Chasm (`083m06x39y57`):** **`median A_V = 12.6 mag`**, **`P90 = 22.4 mag`**, **`map peak = 23.3 mag`**.
 - **Western Outskirts (`083m06x41y56`):** `median A_V = 4.7 mag` (`P90 = 11.4 mag`).
+- *Sightline Caveat:* Beam averaging over `~49″`, foreground-tracer dilution, and sub-arcminute clumpiness mean this map is an uncertain beam-averaged sightline reference rather than a strict sightline upper bound (as shown by individual tracers reaching `43 mag` above the `23.3 mag` map peak).
 
 [![Orion M42 NICER 2D Extinction Map and Rv=5.39 Grain Growth Measurement](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/orion_m42/outputs/figures/fig06_nicer_extinction_and_rv.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@16ff781/roman/orion_m42/outputs/figures/fig06_nicer_extinction_and_rv.svg)
 
 ---
 
-## 3. Deep Substellar & Planetary-Mass Hunt
+## 3. Deep Substellar & Planetary-Mass Candidate Hunt
 
-Searching our `3,261` spike-vetoed clean stars for strictly point-like `F062` optical dropouts (`SNR ≥ 10` in both `F158` and `F213`, `< 3σ` in `F062`) yields **`142` Tier B substellar candidates** down to **`F213 = 23.94 AB`** ($`\sim 2\text{–}13\,M_{\rm Jup}`$ at 400 pc). Cross-matching against 10 VizieR Orion catalogs (`JWST`, `VLT/HAWK-I`, `VISION VISTA`, `HST`, `COUP`, `Spitzer`, `MLLA`, `HC2000`) and `4,022` SIMBAD objects isolates **`107` brand-new Roman-only candidates** (`72` outside JWST's footprint, `35` inside).
+Searching our `3,261` spike-vetoed stars for point-like `F062` optical dropouts (`SNR ≥ 10` in `F158` and `F213`, `< 3σ` in `F062`) using **two separate native-scale cuts** — apparent `F213 ≥ 20.2 AB` and NICER-dereddened `M_F213,dered ≥ 11.2 AB` — yields **`142` Tier B optical-dropout detections** down to **`F213 = 23.94 AB`** (fitted `M_F213,0 = 11.50–15.87 AB` native; `11.05–15.42 AB` HAWK-I ZP-anchored). Cross-matching against 10 VizieR Orion catalogs (`JWST`, `VLT/HAWK-I`, `VISION VISTA`, `HST`, `COUP`, `Spitzer`, `MLLA`, `HC2000`) and `4,022` SIMBAD objects isolates **`107` initial previously uncataloged Roman-only detections** (`72` outside JWST's footprint, `35` inside). Visual vetting of `61` leading entries rejects `4` filament/blend/glare artifacts, leaving **`103` surviving unmatched detections** (`70` outside JWST; `46` not yet visually audited; `76` surviving young-substellar/`F106`-dropout candidates and `27` `Tier3A`/`3B` sources with plausible compact-galaxy or embedded-YSO interpretations, with unquantified residual uncataloged background contamination).
 
 [![Orion M42 Substellar Hunt and Wide-Pair Test](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/orion_m42/outputs/figures/fig07_substellar_hunt_and_pairs.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@16ff781/roman/orion_m42/outputs/figures/fig07_substellar_hunt_and_pairs.svg)
 
-- **Next:** [Commissioning QA & Zero-Point Audit](Orion-M42-Commissioning-QA-and-Zero-Point-Audit) · [Honaker+2026 Benchmark](Orion-M42-Honaker-2026-In-Flight-Benchmark) · **[107-Candidate Substellar Catalog](Orion-M42-Substellar-Candidate-Catalog)** · **[60-Candidate Visual Galleries](Orion-M42-Visual-Vetting-Galleries)**
+- **Next:** [Manuscript & Valency Review](Orion-M42-Manuscript-and-Valency-Review) · [Commissioning QA & Zero-Point Audit](Orion-M42-Commissioning-QA-and-Zero-Point-Audit) · [Honaker+2026 Benchmark](Orion-M42-Honaker-2026-In-Flight-Benchmark) · **[107-Entry Substellar Catalog](Orion-M42-Substellar-Candidate-Catalog)** · **[60-Candidate Visual Galleries](Orion-M42-Visual-Vetting-Galleries)**

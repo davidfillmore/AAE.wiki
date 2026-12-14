@@ -26,10 +26,11 @@
 ---
 
 ### Orion Nebula (`M42` / `PID 1083`)
+- **[Manuscript & Valency Review](Orion-M42-Manuscript-and-Valency-Review)**
 - [Overview: Feedback, Dust & Substellar Hunt](Orion-M42-Roman-First-Images-Overview)
 - [Commissioning QA & Zero-Point Audit](Orion-M42-Commissioning-QA-and-Zero-Point-Audit)
 - [Honaker+2026 In-Flight Benchmark](Orion-M42-Honaker-2026-In-Flight-Benchmark)
-- **[107-Candidate Substellar Catalog](Orion-M42-Substellar-Candidate-Catalog)**
+- **[107-Entry Substellar Candidate Catalog](Orion-M42-Substellar-Candidate-Catalog)**
 - **[60-Candidate Visual Vetting Galleries](Orion-M42-Visual-Vetting-Galleries)**
 
 ---
@@ -38,5 +39,6 @@
 - [Carina 29 Vetted Discoveries CSV](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/carina_ngc3324/outputs/tables/carina_ngc3324_master_vetted_catalog.csv)
 - [Carina 239 L3-Verified YSOs CSV](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/carina_ngc3324/outputs/tables/carina_ngc3324_yso_8band_full.csv)
 - [Carina Walkthrough Notebook](https://github.com/davidfillmore/AAE/blob/main/roman/carina_ngc3324/carina_ngc3324_walkthrough.ipynb)
-- [Orion 107-Candidate Master CSV](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/orion_m42/outputs/tables/orion_m42_new_roman_substellar_catalog_107.csv)
+- [Orion Manuscript PDF (9 pp.)](https://github.com/broomfield-digital/Roman/blob/main/explorations/orion_m42/manuscript/orion_substellar_roman.pdf)
+- [Orion 107-Entry Master CSV](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/orion_m42/outputs/tables/orion_m42_new_roman_substellar_catalog_107.csv)
 - [Orion Walkthrough Notebook](https://github.com/davidfillmore/AAE/blob/main/roman/orion_m42/orion_m42_walkthrough.ipynb)

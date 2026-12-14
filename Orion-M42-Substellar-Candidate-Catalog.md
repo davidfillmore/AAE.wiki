@@ -1,10 +1,10 @@
-# Master Catalog of 107 Brand-New Roman-Only Orion Nebula (`M42` / `PID 1083`) Substellar Candidates
+# Master Catalog of 107 Initial Unmatched Roman-Only Orion Nebula (`M42` / `PID 1083`) `F062`-Dropout Detections
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25174034.svg)](https://doi.org/10.5281/zenodo.25174034)
 
-> **Source Data:** Nancy Grace Roman Space Telescope WFI First Images Commissioning Data (`PID 1083`, 8 Oct 2026, `RomanCAL 1.2.0`), Gaia DR3-anchored astrometry (`~31 mas` median vs Gaia DR3, `~27–34 mas` vs JWST Luhman 2024).
-> **Novelty Verification:** Zero prior counterparts within `0.50″` across 10 VizieR Orion catalogs (`JWST/NIRCam` Luhman 2024, `JWST/NIRSpec` Luhman+2024, `VLT/HAWK-I` Drass+2016, `VISION VISTA`, `COUP` Chandra, `Ricci+2008`, `Robberto+2013` HST, `Spitzer` Megeath+2012, `MLLA`, `HC2000`) and `4,022` SIMBAD objects.
-> **Photometric Scale:** Native `RomanCAL 1.2.0` AB magnitudes are reported alongside VLT/HAWK-I commissioning zero-point-anchored `F213_zp` (`F213 − 0.45` mag). Spectral types follow **Honaker, Gizis & Rothermich et al. (2026; `arXiv:2612.08216`)** with independent Phase 3 NICER cloud extinction priors (`R_V = 5.5`).
+> **Source Data:** Nancy Grace Roman Space Telescope WFI First Images Commissioning Data (`PID 1083`, 8 Oct 2026, `RomanCAL 1.2.0`), Gaia DR3-anchored astrometry (`~31 mas` median vs Gaia DR3, `~27–34 mas` vs JWST Luhman 2024).  
+> **Sample & Contamination Note:** Zero prior counterparts within `0.50″` across 10 VizieR Orion catalogs and `4,022` SIMBAD objects excludes *previously cataloged* sources only and does not quantify uncataloged faint compact galaxies or reddened background stars. Of the **107 initial unmatched detections** (`72` outside JWST), `61` leading entries were visually inspected (`55` Gold, `2` Silver, `4` demoted artifacts), leaving **103 surviving detections** (`70` outside JWST; `46` not yet visually audited, including `27` `Tier3A`/`3B` entries with plausible non-substellar interpretations). See [Manuscript & Valency Review](Orion-M42-Manuscript-and-Valency-Review).  
+> **Photometric Scale:** Native `RomanCAL 1.2.0` AB magnitudes are reported alongside VLT/HAWK-I commissioning zero-point-anchored `F213_zp` (`F213 − 0.45` mag). Baseline spectral types follow **Honaker, Gizis & Rothermich et al. (2026; `arXiv:2612.08216`)** evaluated on native colors with our Phase 3 NICER sightline extinction reference (`R_V = 5.5`).  
 > **Machine-Readable CSV:** [orion_m42_new_roman_substellar_catalog_107.csv](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/orion_m42/outputs/tables/orion_m42_new_roman_substellar_catalog_107.csv) · **Visual Cutout Atlas:** [60-Candidate Visual Vetting Galleries](Orion-M42-Visual-Vetting-Galleries)
 
 ## Priority Tier Breakdown
@@ -19,7 +19,8 @@
 | **`Tier2_Visual_Caution`** | **4** | 2 | 2 | Visual (7-col) | Visually demoted candidates (elongated blends/galaxies, linear filaments/jets, or bright-star glare) |
 | **`Tier3A_T_PMO_or_CompactGal`** | **19** | 15 | 4 | Auto PSF | Blue `F158−F213` / red `F106−F158` wedge (`Q_YHK > 0.90`): methane `T0–T5` PMOs **or** compact Balmer-break galaxies |
 | **`Tier3B_KExcess_YSO_or_RedBG`** | **8** | 8 | 0 | Auto PSF | Extreme `K`-band excess (`F158−F213 > 0.85`): embedded YSO disks or dusty background galaxies |
-| **Total Brand-New Roman-Only** | **107** | **72** | **35** | **61 visually vetted** | Complete ranked Roman `PID 1083` discovery catalog |
+| **Surviving Post-Vetting** | **103** | **70** | **33** | **57 Gold/Silv + 46 Auto** | `76` young-substellar/`F106`-drop candidates + `27` `Tier3A`/`3B` alternative-interp. sources |
+| **Total Initial Unmatched** | **107** | **72** | **35** | **61 visually audited** | Complete ranked Roman `PID 1083` initial unmatched catalog (incl. `4` `Tier2` rejections) |
 
 ---
 

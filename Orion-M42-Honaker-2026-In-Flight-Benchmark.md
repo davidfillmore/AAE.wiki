@@ -35,24 +35,26 @@ Using `22` clean, disk-free spectroscopically typed ONC brown dwarfs (`12` `JWST
 | **`JWST/NIRSpec` (`N = 12`, exact $`A_K`$)** | `F106 − F213` | `+0.316 ± 0.274 mag` | — | `0.262 mag` |
 | **Combined Clean ONC (`N = 22`)** | **`F158 − F213`** | `+0.140 ± 0.203 mag` | **`+0.032 ± 0.203 mag`** | **`0.112 mag`** |
 
-**Result:** In-flight Roman `F158 − F213` tracks Honaker+2026's young polynomial slope tightly, with **`MAD = 0.104 mag`** matching Honaker+2026's published synthetic scatter (`0.112 mag`) to `0.008 mag`, and zero systematic bias (`+0.03` to `+0.08 mag`, $`<1\sigma`$) once anchored to VLT/HAWK-I!
+**Result:** In-flight Roman `F158 − F213` tracks Honaker+2026's young polynomial slope tightly, with **`MAD = 0.104 mag`** matching Honaker+2026's published synthetic scatter (`0.112 mag`) to `0.008 mag`, and small residual bias (`+0.032` to `+0.081 mag`) after subtracting the empirical warm-star VLT/HAWK-I color offset (`+0.108 mag`; native `+0.189 ± 0.104 mag`), noting that transferring a warm-star cross-filter offset to H₂O-bearing cool dwarfs remains approximate pending spectrophotometric passband synthesis ([Valency Review Tracker](Orion-M42-Manuscript-and-Valency-Review)).
 
 [![First In-Flight Benchmark of Honaker+2026 and Substellar H-R Diagram](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/orion_m42/outputs/figures/fig11_honaker26_spectral_typing.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@16ff781/roman/orion_m42/outputs/figures/fig11_honaker26_spectral_typing.svg)
 
 ---
 
-## 4. Photometric Spectral Typing of All 142 Tier B Candidates (`107` Brand-New)
-Jointly fitting `(SptN, A_V)` against Honaker+2026 Young (`M6.5–L6.5`) and Field T-dwarf (`L9–T8`) tracks with our independent Phase 3 NICER 2D cloud extinction prior (`median A_V,cloud = 6.88 mag`, `median fitted A_V = 3.1 mag`) partitions all `142` Tier B candidates cleanly:
+## 4. Photometric Spectral Typing of All 142 Tier B Detections (`107` Initial Unmatched; `103` Surviving)
+Jointly fitting `(SptN, A_V)` on **native `RomanCAL 1.2.0` colors** against Honaker+2026 Young (`M6.5–L6.5`) and Field T-dwarf (`L9–T8`) tracks with our Phase 3 NICER sightline extinction reference (`median A_V,cloud = 6.88 mag`, `median fitted A_V = 3.1 mag`) partitions all `142` Tier B detections as follows:
 
-| Honaker+2026 Class | All 142 | **New Roman-Only (107)** | New Outside JWST (72) | New Inside JWST (35) |
+| Honaker+2026 Class | All 142 | **Initial Unmatched (107)** | Out JWST (72) | In JWST (35) |
 |---|---:|---:|---:|---:|
-| **`Young_L0_L6_PMO`** | 39 | **30** (`27` Gold, `1` Silver, `2` Caution) | 18 | 12 |
-| **`F106_Dropout_Red_PMO`** | 31 | **30** (`27` Gold, `1` Silver, `2` Caution) | 18 | 12 |
-| **`Young_M7_M9_BD`** | 33 | **20** (includes wide comp. `#1183`) | 13 | 7 |
-| **`T_PMO_or_CompactGal`** | 25 | **19** | 15 | 4 |
-| **`Embedded_YSO_or_RedBG`** | 14 | **8** | 8 | 0 |
+| **`Young_L0_L6_PMO`** | 39 | **30** (`27` Gold, `1` Silver, `2` Demoted) | 18 | 12 |
+| **`F106_Dropout_Red_PMO`** | 31 | **30** (`27` Gold, `1` Silver, `2` Demoted) | 18 | 12 |
+| **`Young_M7_M9_BD`** | 33 | **20** (`#1183` Gold; `19` uninspected) | 13 | 7 |
+| **`T_PMO_or_CompactGal`** | 25 | **19** (uninspected; compact-gal degenerate) | 15 | 4 |
+| **`Embedded_YSO_or_RedBG`** | 14 | **8** (uninspected; $`K`$-excess / red BG) | 8 | 0 |
+
+> **Calibration & Prior Caveats:** (1) Because the `~49″` NICER map is a beam-averaged sightline reference rather than a strict total-column upper bound, penalizing `A_V > A_V,cloud + 1.5` can bias embedded clump sources toward lower `A_V` / later SpT. (2) Subtracting full VLT/HAWK-I color offsets (`−0.137`, `+0.108`) shifts `Q_YHK` systematically by `+0.372 mag`, which can migrate boundary objects between young-substellar and `Tier3` classes; sensitivity refits are tracked in [Valency Review Tracker](Orion-M42-Manuscript-and-Valency-Review).
 
 ### Spotlight: Newly Resolved `0.92″` (`369 AU`) Wide Companion `#1183` (`Roman-ONC J053534.93-052716.1`)
 - **Primary (`#262` = `[H97b] 20443`):** `F213 = 18.97`, `F106 − F158 = 0.754`, `F158 − F213 = 0.334`, `A_V,NICER = 2.94`.
 - **Companion (`#1183`, `0.92″` due North; uncataloged in HST/ACS, VLT/HAWK-I, and VISION):** `F213 = 22.29` (`ΔF213 = +3.32 mag`), `F106 − F158 = 0.891`, `F158 − F213 = 0.314`, `M_F213,0 = 13.65` native (`13.20` ZP-cal).
-- **Physical Interpretation:** Because its NIR colors closely resemble its host despite being `3.32 mag` fainter, Honaker+2026 typing yields **`L1.3`** if foreground/low-$`A_V`$ ($`A_V \approx 0`$) vs. **`M7.3`** at host extinction ($`A_V \approx 2.94`$) — framing three testable hypotheses: (a) a `~5–8 M_Jup` `L1–L2` wide companion if low-$`A_V`$, (b) an edge-on disk / scattered-light `M7–M8` brown dwarf at host extinction, or (c) a chance-aligned background M dwarf requiring proper motion or spectroscopy (300 Monte Carlo jitter trials predict `1.01 ± 1.02` chance pairs in our footprint, $`p = 0.62`$).
+- **Physical Interpretation & Preliminary Null Check:** Because its NIR colors closely resemble its host despite being `3.32 mag` fainter, Honaker+2026 typing yields **`L1.3`** if foreground/low-$`A_V`$ ($`A_V \approx 0`$) vs. **`M7.3`** at host extinction ($`A_V \approx 2.94`$) — framing three testable hypotheses: (a) a `~5–8 M_Jup` `L1–L2` wide companion if low-$`A_V`$, (b) an edge-on disk / scattered-light `M7–M8` brown dwarf at host extinction, or (c) a chance-aligned background M dwarf requiring proper motion or spectroscopy. A preliminary unmasked 300-trial `5″–45″` local-jitter test predicts `1.01 ± 1.02` chance pairs (one-sided upper-tail $`p = P(N_{\rm MC} \ge 1) = 0.623 \pm 0.028`$), indicating no preliminary wide-pair excess prior to selection-function-masked simulations and artificial-pair recovery modeling.
