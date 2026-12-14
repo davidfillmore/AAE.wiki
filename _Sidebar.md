@@ -1,4 +1,4 @@
-### Amateur Astronomy Explorer
+### Astronomy and Astrophysics Explorer
 
 - **[Home](Home)**
 - **[Astrophysics Tutorial Series](Astrophysics-Tutorial-Index)**
