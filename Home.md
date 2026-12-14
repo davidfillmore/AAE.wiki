@@ -1,8 +1,8 @@
-# Amateur Astronomy Explorations (`AAE`) Wiki
+# Amateur Astronomy Explorer (`AAE`) Wiki
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25174034.svg)](https://doi.org/10.5281/zenodo.25174034)
 
-Welcome to the illustrated atlas and technical notes for **Amateur Astronomy Explorations ([davidfillmore/AAE](https://github.com/davidfillmore/AAE))** — an open-science repository of reproducible astrophysics analyses, catalogs, and cutout atlases built from public space-telescope data.
+Welcome to the illustrated atlas and technical notes for **Amateur Astronomy Explorer ([davidfillmore/AAE](https://github.com/davidfillmore/AAE))** — an open-science repository of reproducible astrophysics analyses, catalogs, and cutout atlases built from public space-telescope data.
 
 > **New to observational astrophysics or want the complete math behind our methods?** Start with our five-part **[Astrophysics & Observational Methods Tutorial Series](Astrophysics-Tutorial-Index)** — progressing from intuitive amateur concepts through worked Roman Space Telescope examples to complete undergraduate derivations with original vector diagrams.
 
