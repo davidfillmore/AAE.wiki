@@ -12,7 +12,7 @@ Welcome to the illustrated atlas and technical notes for **Amateur Astronomy Exp
 
 Analyzed from the **Nancy Grace Roman Space Telescope** Wide Field Instrument (WFI) 8-band First Images commissioning dataset (`PID 1059`, PI: J. Schlieder, observed 23 Oct 2026, released 7 Dec 2026, `RomanCAL 1.2.0` / `photom_0098`) across a 100%-filled `9.08′ × 9.08′` (`6.2 × 6.2 pc`) core grid spanning **all 8 WFI imaging filters** (`F062`–`F213`, `0.62–2.13 µm`; `92,620` unique sources locked to Gaia DR3 at **`7.9–18.6 mas`**).
 
-![Carina / NGC 3324 Triggered Star Formation & Sequential Age Stratification](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/carina_ngc3324/outputs/figures/fig05_carina_triggered_star_formation.png)
+![Carina / NGC 3324 Triggered Star Formation & Sequential Age Stratification](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/carina_ngc3324/outputs/figures/fig05_carina_triggered_star_formation.svg)
 
 ### Quick Highlights
 - **First 7-Band Roman Optical-to-NIR Extinction Law (`0.62–2.13 µm`) & `15″` NICER Map:** Global Gordon+2023 fit yields **$`R_V = 3.05 \pm 0.21`$** (NIR $`A_\lambda \propto \lambda^{-1.90}`$), confirmed via a `>95%`-complete zero-dilution spatial NICER test (`slope = 1.802`, ruling out central-Carina `Tr 14/16` anomalous `R_V = 4.2–5.0` dust by `>6σ`). The `15.3″` NICER map peaks at `A_V = 28.6 mag` (`~3,511 M_sun` cloud gas mass) → **[Read Overview](Carina-NGC3324-Cosmic-Cliffs-Overview)**
@@ -26,7 +26,7 @@ Analyzed from the **Nancy Grace Roman Space Telescope** Wide Field Instrument (W
 
 Analyzed from Roman WFI First Images (`PID 1083`, PI: C. Hedges, observed 8 Oct 2026, released 7 Dec 2026, `RomanCAL 1.2.0` / `photom_0097`) across a contiguous `13.39′ × 9.00′` core grid (`F062, F106, F146, F158, F213`) anchored to **Gaia DR3** (`31.4 mas`; `27–34 mas` vs. **JWST/NIRCam** Luhman 2024).
 
-![Honaker+2026 First In-Flight Benchmark & Orion M42 Substellar H-R Diagram](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/orion_m42/outputs/figures/fig11_honaker26_spectral_typing.png)
+![Honaker+2026 First In-Flight Benchmark & Orion M42 Substellar H-R Diagram](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/orion_m42/outputs/figures/fig11_honaker26_spectral_typing.svg)
 
 ### Quick Highlights
 - **107 Brand-New Roman-Only Substellar Candidates** (`72` outside JWST's NIRCam mosaic, `35` inside) with zero counterparts across 10 VizieR Orion catalogs or `4,022` SIMBAD objects → **[Browse Full Ranked Catalog](Orion-M42-Substellar-Candidate-Catalog)** | **[Download CSV](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/orion_m42/outputs/tables/orion_m42_new_roman_substellar_catalog_107.csv)**

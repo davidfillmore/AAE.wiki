@@ -4,7 +4,7 @@
 **Dataset:** Nancy Grace Roman Space Telescope WFI Commissioning Program **`PID 1059`** (`CAR 169.1: Mosaics and Dithers - BOXGAP6`, PI: J. Schlieder; observed 23 Oct 2026, released 7 Dec 2026, `RomanCAL 1.2.0`, `roman_wfi_photom_0098.asdf`)  
 **Coverage:** Contiguous `2×2` core skycell grid (`160m57x55y30, x55y31, x56y30, x56y31`; `9.08′ × 9.08′` $`\approx 6.2 \times 6.2\text{ pc}`$, 100% pixel fill) across **all 8 Roman WFI imaging filters** (`F062, F087, F106, F129, F146, F158, F184, F213` = `0.62–2.13 µm`) — **`92,620` unique `F213`-anchored sources** (`47,927` clean point sources, `10,004` detected across all 8 bands) locked to Gaia DR3 at **`7.9–18.6 mas`**.
 
-![Roman 8-Band RGB Mosaic of NGC 3324 / Cosmic Cliffs, Astrometry & Gaia Kinematic Cluster](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/carina_ngc3324/outputs/figures/fig01_carina_footprint_and_astrometry_qa.png)
+![Roman 8-Band RGB Mosaic of NGC 3324 / Cosmic Cliffs, Astrometry & Gaia Kinematic Cluster](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/carina_ngc3324/outputs/figures/fig01_carina_footprint_and_astrometry_qa.svg)
 
 ---
 
@@ -25,7 +25,7 @@ Using `36,856` clean, disk-free stars across all 7 narrow/medium WFI bands (`F06
 - **Zero-Dilution Spatial Test (`>95%` `F062`-Complete):** Grouping bright stars (`16.5 < F213 < 19.2`, `N = 3,223`) purely by spatial NICER $`A_V`$ eliminates both optical Malmquist truncation and cavity regression dilution, yielding `E(F062 − F087) / E(F129 − F213) = 1.802` across the Cosmic Cliffs wall (`A_V = 5.2–13.0 mag`) — matching standard Milky Way $`R_V \approx 3.1`$ dust (`1.73`) and ruling out central-Carina (`Tr 14/16`) anomalous $`R_V = 4.2\text{–}5.0`$ dust (`1.33–1.19`) by `>6σ`.
 - **Adaptive `15″` Multi-Band NICER Map (`36,522` Probes):** Resolves the razor-sharp Cosmic Cliffs dust cliff jumping from `A_V ≈ 3.9–4.5 mag` inside Gum 31 to **`A_V = 20–28.6 mag`** in the compressed North Rim and Southern Ridges (`M_gas ≈ 3,511 M_sun` total cloud gas mass; `1,849 M_sun` at $`A_V \ge 10\text{ mag}`$).
 
-![First 7-Band Roman Dust Extinction Law, Zero-Dilution Spatial Test & 15-arcsec NICER Map](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/carina_ngc3324/outputs/figures/fig03_carina_8band_extinction_law_and_nicer.png)
+![First 7-Band Roman Dust Extinction Law, Zero-Dilution Spatial Test & 15-arcsec NICER Map](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/carina_ngc3324/outputs/figures/fig03_carina_8band_extinction_law_and_nicer.svg)
 
 ---
 
@@ -49,7 +49,7 @@ Cross-matching against **Kuhn et al. (2021) Spitzer `SPICY`** (`43` core YSOs) a
 5. **JWST `Reiter+22` MHO Outflows** (`N = 24`) / **Spitzer `SPICY` Class I** (`N = 5`): median $`d_{\rm front} = +0.07\text{ pc}`$ / `+0.13 pc`
 6. **Roman L3 Deeply Embedded Class I** (`N = 93`): median $`d_{\rm front} = +0.45\text{ pc}`$ ($`p = 2.3 \times 10^{-15}`$ vs. Gaia; $`p = 2.9 \times 10^{-3}`$ vs. Class II).
 
-![Triggered Star Formation & Sequential Age Stratification Across Cosmic Cliffs](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/carina_ngc3324/outputs/figures/fig05_carina_triggered_star_formation.png)
+![Triggered Star Formation & Sequential Age Stratification Across Cosmic Cliffs](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/carina_ngc3324/outputs/figures/fig05_carina_triggered_star_formation.svg)
 
 ---
 
