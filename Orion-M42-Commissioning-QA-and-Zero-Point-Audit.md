@@ -15,7 +15,7 @@ While `F062` is locked to Gaia DR3 to `< 12 mas`, `F106/F146/F158/F213` exhibit 
   - **`31.4 mas`** median separation across **`376` Gaia DR3 matches** (propagated to epoch `2026.7685`; `175` kinematic ONC members).
   - **`26.9–33.8 mas`** median separation against **JWST/NIRCam** Luhman (2024) (`74/79 = 93.7%` known ONC brown dwarfs and `170/242 = 70.2%` JWST candidates recovered).
 
-[![Footprint Coverage and Gaia DR3 Astrometry QA](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/orion_m42/outputs/figures/fig01_footprint_and_astrometry_qa.svg)](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/orion_m42/outputs/figures/fig01_footprint_and_astrometry_qa.svg)
+[![Footprint Coverage and Gaia DR3 Astrometry QA](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/orion_m42/outputs/figures/fig01_footprint_and_astrometry_qa.svg)](https://github.com/davidfillmore/AAE/blob/main/roman/orion_m42/outputs/figures/fig01_footprint_and_astrometry_qa.svg)
 
 ---
 
@@ -30,7 +30,7 @@ Bright Trapezium OB stars cast intense 6-fold diffraction spikes across the inne
 - **Exact L3→L4 Flux Scale:** L3 pixels are `MJy/sr` (`1 MJy/sr·px = 71.080 nJy` at `0.0550″/px`), agreeing with official STScI L4 `psf_flux` to `0.01–0.08 mag` using diffraction-scaled encircled energy `EE(r = 0.165″)`: **`F062: 0.789`, `F106: 0.753`, `F146: 0.696`, `F158: 0.652`, `F213: 0.525`**.
 - **Bright-Core Clipping:** Because `PID 1083` dithers carried small per-exposure WCS shifts (`0.05″–0.20″`), `RomanCAL 1.2.0`'s `outlier_detection` step (`scale: 1.2 0.7`, `snr: 5.0 4.0`) clipped peak pixels on bright stars — creating explicit `NaN` core holes (`173` in `F158`, `201` in `F213`) and core weight depression (`w_core / w_ann → 0.0–0.4`) on stars brighter than `F213 ≈ 18.5`. Core-hole stars were flagged and excluded from color analyses.
 
-[![Photometric Depth, Core-Hole QA, and Spike Veto](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/orion_m42/outputs/figures/fig02_photometric_depth_and_qa.svg)](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/orion_m42/outputs/figures/fig02_photometric_depth_and_qa.svg)
+[![Photometric Depth, Core-Hole QA, and Spike Veto](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/orion_m42/outputs/figures/fig02_photometric_depth_and_qa.svg)](https://github.com/davidfillmore/AAE/blob/main/roman/orion_m42/outputs/figures/fig02_photometric_depth_and_qa.svg)
 
 ---
 
