@@ -11,7 +11,7 @@ Five-column 8-band close-ups (`F062` Hα, `F129`, `F184` Paα, `F213` H₂/Ks, a
 - **`AGAL G286.118-00.114` (`id = 1533`):** Completely dark in `F062`, faint pinpoint in `F129` (`21.82`), blazing golden 6-spike Class I protostar in `F213` (`14.52`, AllWISE `W1 − W2 = +1.50`).
 - **`AGAL G286.153-00.146` & North Rim Pair (`CAR-CI-12 + CAR-CI-08`):** Newly resolved embedded protostars and a `4″` (`~9,400 AU`) Class I pair shining straight through `A_V = 21–28 mag` dust pillars.
 
-[![Roman 8-Band Close-Ups of Cosmic Cliffs Herbig-Haro Jets, ATLASGAL Cores & Protostars](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/carina_ngc3324/outputs/figures/fig06_carina_outflows_and_cores_8band.svg)](https://github.com/davidfillmore/AAE/blob/main/roman/carina_ngc3324/outputs/figures/fig06_carina_outflows_and_cores_8band.svg)
+![Roman 8-Band Close-Ups of Cosmic Cliffs Herbig-Haro Jets, ATLASGAL Cores & Protostars](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/carina_ngc3324/outputs/figures/fig06_carina_outflows_and_cores_8band.svg)
 
 ---
 
@@ -19,7 +19,7 @@ Five-column 8-band close-ups (`F062` Hα, `F129`, `F184` Paα, `F213` H₂/Ks, a
 
 Notable highlights: **`CAR-CI-01`** (`d_front = +0.01 pc`, `H−K = +2.94`, `ex = +1.22`) and `F129`-dropout binary **`CAR-CI-03`** (`F129 > 26.8`, `H−K = +3.79`, `0.8″` SW companion) tucked right on the knife-edge of JWST's Cosmic Cliffs rim, plus **`CAR-CI-02`** showing a resolved bipolar/reflection cavity inside the `A_V = 22` North Rim core.
 
-[![Visual Vetting Gallery A: Top 10 Novel Embedded Class I Protostars](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/carina_ngc3324/outputs/figures/fig07a_carina_vetting_class1_protostars.svg)](https://github.com/davidfillmore/AAE/blob/main/roman/carina_ngc3324/outputs/figures/fig07a_carina_vetting_class1_protostars.svg)
+![Visual Vetting Gallery A: Top 10 Novel Embedded Class I Protostars](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/carina_ngc3324/outputs/figures/fig07a_carina_vetting_class1_protostars.svg)
 
 ---
 
@@ -27,7 +27,7 @@ Notable highlights: **`CAR-CI-01`** (`d_front = +0.01 pc`, `H−K = +2.94`, `ex 
 
 Flagship rim-embedded substellar disk candidates **`CAR-VLM-01, 02, 07, 09`** (`F213 = 22.09–23.52`, `~20–75 M_Jup`); note how the `11″` wide context column cleanly exposed and rejected **`CAR-VLM-03`** (`id = 74157`) for sitting directly on a bright neighboring star's diagonal diffraction spike.
 
-[![Visual Vetting Gallery B: Top 10 Optical-Dropout VLM / Substellar Disk YSOs](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/carina_ngc3324/outputs/figures/fig07b_carina_vetting_vlm_substellar_ysos.svg)](https://github.com/davidfillmore/AAE/blob/main/roman/carina_ngc3324/outputs/figures/fig07b_carina_vetting_vlm_substellar_ysos.svg)
+![Visual Vetting Gallery B: Top 10 Optical-Dropout VLM / Substellar Disk YSOs](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/carina_ngc3324/outputs/figures/fig07b_carina_vetting_vlm_substellar_ysos.svg)
 
 ---
 
@@ -35,4 +35,4 @@ Flagship rim-embedded substellar disk candidates **`CAR-VLM-01, 02, 07, 09`** (`
 
 Notable highlights: **`CAR-CI-14`** (`ex = +1.48 mag`!), a textbook **radiative-driven implosion (RDI) globulette** emerging from the bright ionized tip of a `2.5″` dark elephant-trunk core; **`CAR-OUT-01`** (`MHO 1650`, `2.9″`) displaying a visible collimated NE/NW jet cavity; and three clean Roman candidate driving sources (**`CAR-OUT-02, 03, 04`**) adjacent to orphan JWST outflows `MHO 1648`, `MHO 1631`, and `MHO 1654`.
 
-[![Visual Vetting Gallery C: Additional High-Excess Class I Protostars & JWST MHO Outflow Candidates](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/carina_ngc3324/outputs/figures/fig07c_carina_vetting_extra_protostars_and_outflows.svg)](https://github.com/davidfillmore/AAE/blob/main/roman/carina_ngc3324/outputs/figures/fig07c_carina_vetting_extra_protostars_and_outflows.svg)
+![Visual Vetting Gallery C: Additional High-Excess Class I Protostars & JWST MHO Outflow Candidates](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/carina_ngc3324/outputs/figures/fig07c_carina_vetting_extra_protostars_and_outflows.svg)

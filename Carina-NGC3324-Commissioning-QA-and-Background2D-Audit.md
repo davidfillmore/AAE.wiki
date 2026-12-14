@@ -22,7 +22,7 @@ Benchmarked against `7,135` Preibisch et al. (2014) VLT/HAWK-I stars and `916` c
 - `F213 − HAWK-I` (`19–21.5`, $`N = 3,807`$): **`+0.125 ± 0.224 mag`**
 - Differential NIR color zero points (`N = 3,726`): `d(F129 − F158) = +0.058 mag`, **`d(F158 − F213) = -0.008 mag`**.
 
-[![8-Band Completeness, photom_0098 ZP Audit & PSF Sharpness](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/carina_ngc3324/outputs/figures/fig02_carina_photometry_and_zp_audit.svg)](https://github.com/davidfillmore/AAE/blob/main/roman/carina_ngc3324/outputs/figures/fig02_carina_photometry_and_zp_audit.svg)
+[![8-Band Completeness, photom_0098 ZP Audit & PSF Sharpness](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/carina_ngc3324/outputs/figures/fig02_carina_photometry_and_zp_audit.svg)](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/carina_ngc3324/outputs/figures/fig02_carina_photometry_and_zp_audit.svg)
 
 ---
 
@@ -42,4 +42,4 @@ Re-measuring all `14,781` broad pre-candidates + `1,500` control stars directly 
 - **Tightened `Q_H18K` photometric scatter by nearly `2×`** (`0.098 → 0.052 mag` MAD) and `Q_JHK` scatter from `0.094 → 0.076 mag`.
 - **Recommendation for Roman H II-Region Science:** Always verify faint `F184` (and `F062` Hα) L4 catalog colors inside high-contrast PDR dust pillars using tight local-annulus L3 photometry before claiming embedded Class I protostars!
 
-[![Local-Annulus L3-Verified YSO Color-Color Planes Showing Background2D False-Positive Collapse](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/carina_ngc3324/outputs/figures/fig04_carina_8band_yso_ccds.svg)](https://github.com/davidfillmore/AAE/blob/main/roman/carina_ngc3324/outputs/figures/fig04_carina_8band_yso_ccds.svg)
+[![Local-Annulus L3-Verified YSO Color-Color Planes Showing Background2D False-Positive Collapse](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/carina_ngc3324/outputs/figures/fig04_carina_8band_yso_ccds.svg)](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/carina_ngc3324/outputs/figures/fig04_carina_8band_yso_ccds.svg)
