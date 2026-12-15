@@ -1,54 +1,94 @@
-# Orion Nebula (`M42` / `PID 1083`) — `RomanCAL 1.2.0` Commissioning QA & Zero-Point Audit
+# Orion Nebula (`M42` / `PID 1083`): Data Quality of the Public Mosaics
 
-> **Pipeline:** `RomanCAL 1.2.0` (`MosaicModel` L3 + `MosaicSourceCatalogModel` L4; `roman_wfi_photom_0097.asdf`), drizzled to `0.0550″/px` (`5000 × 5000 float32` per skycell).  
-> **Scripts:** [`00_fetch_gaia_and_calib.py`](https://github.com/davidfillmore/AAE/blob/main/roman/orion_m42/00_fetch_gaia_and_calib.py) → [`01c_recenter_and_rephot.py`](https://github.com/davidfillmore/AAE/blob/main/roman/orion_m42/01c_recenter_and_rephot.py) & [`06_honaker26_spectral_typing.py`](https://github.com/davidfillmore/AAE/blob/main/roman/orion_m42/06_honaker26_spectral_typing.py)
+> **Data:** Level 3 coadds and Level 4 catalogs of Program 1083, `RomanCAL 1.2.0`, `roman_wfi_photom_0097.asdf`, `0.0550″` per pixel.  
+> **Scripts:** [`11_coadd_integrity_and_registration.py`](https://github.com/davidfillmore/AAE/blob/main/roman/orion_m42/11_coadd_integrity_and_registration.py), [`10_passbands_and_isochrones.py`](https://github.com/davidfillmore/AAE/blob/main/roman/orion_m42/10_passbands_and_isochrones.py), [`14_spike_veto_audit.py`](https://github.com/davidfillmore/AAE/blob/main/roman/orion_m42/14_spike_veto_audit.py)
 
-Five real commissioning characteristics of the December 7, 2026 `PID 1083` release were diagnosed and quantified before science extraction:
-
----
-
-## 1. Piecewise Inter-Band WCS Offsets (`0.05″–0.35″`) → Gaia DR3 Local K-NN Warp
-While `F062` is locked to Gaia DR3 to `11.0–16.5 mas`, `F106/F146/F158/F213` exhibit coherent per-SCA astrometric shifts (up to `5.3 px` in southern `F146`), causing naive `0.15″` L4 catalog cross-matching to drop `>90%` of stars.
-- **Fix (`01_astrometry_and_catalog.py` & `01c_recenter_and_rephot.py`):** Select clean non-halo registration peaks (`peak_SNR ≥ 8`, `sharp ≥ 2.2`, `|round| < 0.45`, up to `1,200`/band), match `1:1` within `±3.2 px` of the `0.6 px` 2D offset-histogram mode, fit a 4-iteration `2.8·MAD` affine baseline, and chain local `K`-NN median warps (`Gaia → F062 → F106 → F158 → {F146, F213}`; `K = clip(floor(N_fit/10), 7, 15)` for `N_fit ≥ 30`, `1.5 px` outlier cut), followed by sub-pixel peak recentering (`min(r_base, max(2.0 px, 0.45 d_nn))`, `r_base = 5.0 px` / `8.5 px` in `F146`, peak `>4.5·MAD`, `5×5` centroid).
-- **Verified Astrometric Accuracy:**
-  - **`17.3–57.3 mas`** leave-one-out out-of-sample cross-validation MAD residuals across all 6 tiles × 5 bands (`17.3–24.2` in `F062`, `33.1–53.4` in `F106`, `38.3–56.4` in `F146`, `39.4–55.0` in `F158`, `32.1–57.3 mas` in `F213`; `N_fit = 33–232`/tile).
-  - **`31.4 mas`** median separation across **`376` Gaia DR3 matches** (propagated to epoch `2026.7685`; `175` kinematic ONC members).
-  - **`26.9–33.8 mas`** median separation against **JWST/NIRCam** Luhman (2024) (`74/79 = 93.7%` known ONC brown dwarfs and `170/242 = 70.2%` JWST candidates recovered), and **`27.0–30.7 mas`** median `F158–F213` centroid offsets across the 61 visually vetted faint dropouts (`36.6 mas` vs. JWST for the 6 JWST-matched Tier B dropouts). Full position/magnitude holdout and synthetic dropout injection tests are queued in the [Valency Review Tracker](Orion-M42-Manuscript-and-Valency-Review).
-
-[![Footprint Coverage and Gaia DR3 Astrometry QA](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/orion_m42/outputs/figures/fig01_footprint_and_astrometry_qa.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@16ff781/roman/orion_m42/outputs/figures/fig01_footprint_and_astrometry_qa.svg)
+> **Revised December 15, 2026.** The first version of this page missed the misaligned images of Section 1 and overstated the zero-point offsets of Section 3.
 
 ---
 
-## 2. 6-Pair Azimuthal Diffraction-Spike Veto (`150×` Star-vs-Spike Separation)
-Bright Trapezium OB stars cast intense 6-fold diffraction spikes across the inner `r < 0.15 pc` core that heavily contaminate raw L4 catalogs.
-- **Fix (`01b_spike_and_artifact_veto.py`):** Requiring `≥ 8` finite core pixels (`r ≤ 2.2 px`) and `≥ 5` valid `30°` opposite-wedge pairs (`≥ 8` finite pixels each), the piecewise ridge metric sets `R_ridge = (max_k I_k − I_sky) / (I_core,90 − I_sky)` when `I_core,90 − I_sky > 0`, and **`R_ridge = 1.0` (automatic veto)** whenever `I_core,90 − I_sky ≤ 0` (preventing division by zero or sign reversal), while protecting Gaia DR3 stars (`RUWE < 2.0`, unsaturated `F158`). This separates genuine Gaia ONC stars (`median = 0.003`, 95th percentile `0.008`) from spider spikes (`median = 0.452` inside `r < 0.06 pc`) by **`150×`**, removing **`2,930` spike/filament false positives** (`6,227` raw detections → `3,261` spike-vetoed stars).
-- **Narrow-Spike Caveat:** Because each `30°` opposite-wedge pair uses a pixel median, narrow spikes or linear filaments occupying `<50%` of a wedge can evade this veto—as evidenced by the `2/60` (`3.3%`) narrow-filament/grazing-spike contaminants (`#2961`, `#3407`) caught visually. Synthetic narrow-spike injection completeness tests are tracked in [Valency Review Tracker](Orion-M42-Manuscript-and-Valency-Review).
+## 1. Misaligned Images Inside the Mosaics
+
+Each Level 3 skycell combines one to three detector images. In the cluster field some of them are misaligned by up to **1.7″** (30 to 32 pixels) in `F213` and 0.8″ in `F146`. A star then appears blurred or twice, and its measured brightness drops by **0.5 to 4 mag** in that filter. No flag in the catalogs marks this, and it cannot be corrected by shifting the whole skycell.
+
+[![Verified area of the cluster mosaics and the flux lost in misaligned zones](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/orion_m42/outputs/figures/fig14_coadd_integrity.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@5f2b98d/roman/orion_m42/outputs/figures/fig14_coadd_integrity.svg)
+
+*Left: area with verified photometry, and the 142 dropouts. Right: flux lost in each zone. A zone is an area covered by one fixed set of input images. Zones with a single input agree with each other; zones that combine two or three lose up to 4.3 mag.*
+
+Verified fraction of each skycell by filter:
+
+| Skycell | `F062` | `F106` | `F146` | `F158` | `F213` | Verified area (arcmin²) | Dropouts verified / all |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| `083m06x39y56` | 0.52 | 0.99 | 0.16 | 0.57 | 0.99 | 7.9 | 18 / 35 |
+| `083m06x39y57` | 1.00 | 1.00 | 0.56 | 0.56 | 1.00 | 11.9 | 9 / 27 |
+| `083m06x40y56` | 0.71 | 0.71 | 0.34 | 0.54 | 0.54 | 11.3 | 16 / 21 |
+| `083m06x40y57` | 0.31 | 0.68 | 0.23 | 0.68 | 0.78 | 4.6 | 1 / 4 |
+| `083m06x41y56` | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.0 | 0 / 19 |
+| `083m06x41y57` | 0.22 | 0.00 | 0.22 | 0.12 | 0.22 | 0.0 | 0 / 36 |
+| **Cluster field** | | | | | | **33.9 of 119** | **44 / 142** |
+| Control field (mean) | 0.83 | 0.94 | 0.95 | 0.93 | 0.94 | 130.6 of 164 | |
+
+The area counts where `F062`, `F106`, `F158`, and `F213` are all verified. Some of the rest could not be tested because it contains too few stars.
+
+[![Cutouts of misaligned and intact stars](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/orion_m42/outputs/figures/fig15_misalignment_cutout_gallery.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@5f2b98d/roman/orion_m42/outputs/figures/fig15_misalignment_cutout_gallery.svg)
+
+*Examples, 3.4″ wide. First two rows: stars in misaligned zones. Third row: the known brown dwarf #775 in a verified zone.*
+
+**How to check other Roman mosaics:**
+1. Read the `context` array of the coadd. It shows which input images contribute to each pixel.
+2. Compare the photometry of stars in zones with one input and with several inputs. Zones with one input cannot be misaligned internally.
+3. Look for second images of stars in the autocorrelation of the mosaic.
+4. Use zones with one input, or the Level 2 images, where the test fails.
+
+## 2. Alignment Between Filters
+
+Apart from the problem above, the filters are offset from each other by 0.05″ to 0.35″, with jumps between detectors. `F062` agrees with *Gaia* DR3; we tied the other filters to it with local shifts measured from bright stars.
+
+To test this, we withheld a fifth of the stars from every fit and looked for them at the predicted positions:
+
+| | `F106` | `F146` | `F158` | `F213` |
+|---|---:|---:|---:|---:|
+| Verified zones: found / median residual | 99% / 22 mas | 70% / 23 mas | 96% / 29 mas | 99% / 23 mas |
+| Other zones | 98% / 37 mas | 62% / 50 mas | 92% / 39 mas | 26% / 43 mas |
+| Control field | 100% / 5 mas | 100% / 4 mas | 99% / 4 mas | 94% / 4 mas |
+
+[![Footprint and alignment of the filters](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/orion_m42/outputs/figures/fig01_footprint_and_astrometry_qa.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@16ff781/roman/orion_m42/outputs/figures/fig01_footprint_and_astrometry_qa.svg)
+
+## 3. Brightness Calibration
+
+We compared Roman magnitudes in the uncrowded control field with 2MASS, VISION, UKIDSS, VHS, and Pan-STARRS, using synthetic photometry for the differences between the filters. Roman catalog magnitudes are too faint:
+
+| | `F062` | `F106` | `F146` | `F158` | `F213` |
+|---|---:|---:|---:|---:|---:|
+| Offset (mag) | 0.26 | 0.37 | 0.42 | 0.33 | 0.33 |
+| Spread between reference catalogs | 0.02 | 0.02 | 0.03 | 0.03 | 0.03 |
+| Part due to our aperture correction | 0.06 | 0.11 | 0.13 | 0.11 | 0.11 |
+| Offset of `RomanCAL 1.2.0` itself | 0.20 | 0.26 | 0.29 | 0.22 | 0.21 |
+
+- The offsets nearly cancel in the near-infrared colors: +0.04 mag in `F106 − F158` and +0.01 mag in `F158 − F213`, each ± 0.04.
+- In the cluster field the colors are less certain, by 0.1 to 0.2 mag.
+- The first version quoted 0.45 to 0.67 mag. It interpolated between ground-based filters and used stars in misaligned zones.
+
+[![Zero points and isochrones](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/orion_m42/outputs/figures/fig16_zero_points_isochrones.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@5f2b98d/roman/orion_m42/outputs/figures/fig16_zero_points_isochrones.svg)
+
+## 4. Depth
+
+Nebular light limits the depth. The 3σ limit for point sources in `F213` is 20.5 to 21.1 AB near the Trapezium and 24.7 to 25.2 in the outskirts, compared with 25.9 in the control field.
+
+[![Depth of the cluster field](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/orion_m42/outputs/figures/fig02_photometric_depth_and_qa.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@16ff781/roman/orion_m42/outputs/figures/fig02_photometric_depth_and_qa.svg)
+
+## 5. Diffraction Spikes and Filaments
+
+Bright stars produce spikes that source finders mistake for stars. We compare the brightness in six pairs of opposite 30° wedges around each source with its core and reject sources with a bright ridge. This removes 2,930 of 6,227 entries.
+
+- It wrongly rejects 1.6% of injected stars.
+- It lets at most 1% of injected ridges pass if they are at least 2.5 pixels wide, but 7 to 34% of ridges that are narrower than a star (1.5 pixels).
+- A stricter version of the test rejects none of the 44 verified dropouts.
+
+## 6. Do Not Use `F146` as a Water-Band Filter
+
+`F146` covers 0.9 to 2.0 µm and contains the 1.4 µm water band. We had used it to look for water absorption. Synthetic photometry shows that the index changes by less than 0.05 mag between K dwarfs and L7 dwarfs, and its correction for dust varies by more than a factor of two. All 18 sources that the first version selected this way lie in misaligned zones.
 
 ---
 
-## 3. Radial Photometric Depth & `outlier_detection` Bright-Core Clipping
-- **Radial Depth Gradient:** 3σ point-source sensitivity rises from **`20.6–21.1 AB`** in the blazing Trapezium core (`52 MJy/sr`) to **`24.7–25.7 AB`** in the quiet western outskirts (`083m06x41y56`).
-- **Exact L3→L4 Flux Scale:** L3 pixels are `MJy/sr` (`1 MJy/sr·px = 71.080 nJy` at `0.0550″/px`), agreeing with official STScI L4 `psf_flux` to `0.01–0.08 mag` using diffraction-scaled encircled energy `EE(r = 0.165″)`: **`F062: 0.789`, `F106: 0.753`, `F146: 0.696`, `F158: 0.652`, `F213: 0.525`**.
-- **Bright-Core Clipping:** Because `PID 1083` dithers carried small per-exposure WCS shifts (`0.05″–0.20″`), `RomanCAL 1.2.0`'s `outlier_detection` step (`scale: 1.2 0.7`, `snr: 5.0 4.0`) clipped peak pixels on bright stars — creating explicit `NaN` core holes (`173` in `F158`, `201` in `F213`) and core weight depression (`w_core / w_ann → 0.0–0.4`) on stars brighter than `F213 ≈ 18.5`. Core-hole stars were flagged and excluded from color analyses.
-
-[![Photometric Depth, Core-Hole QA, and Spike Veto](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/orion_m42/outputs/figures/fig02_photometric_depth_and_qa.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@16ff781/roman/orion_m42/outputs/figures/fig02_photometric_depth_and_qa.svg)
-
----
-
-## 4. Commissioning `PID 1083` AB Zero-Point Audit vs. HAWK-I, VISTA & JWST
-Cross-checking our aperture photometry, official STScI L4 `psf_flux`, and direct `r = 12–16 px` (`0.66″–0.88″`) L3 pixel sums against AB-converted reference magnitudes using log-$`\lambda`$ relations (`F158_pred = 0.8424 H + 0.1576 J`, `F213_pred = 0.9579 Ks + 0.0421 H`, and linear blueward extrapolation `F106_pred = J − 0.618 (H − J)`) reveals a systematic apparent offset in `PID 1083` (`roman_wfi_photom_0097.asdf`):
-
-| Reference Survey | Sample | `ΔZP(F106)` | `ΔZP(F158)` | `ΔZP(F213)` | `Δ(F106 − F158)` | `Δ(F158 − F213)` |
-|---|---|---:|---:|---:|---:|---:|
-| **VLT/HAWK-I** (Drass+2016) | All (`N = 200`) | `+0.580` | `+0.674` | `+0.447` | `-0.137` | `+0.108` |
-| **VLT/HAWK-I** (Faint Unclipped `18.5–20.5`) | Faint (`N = 81`) | `+0.543` | `+0.644` | `+0.428` | `-0.136` | `+0.061` |
-| **VISION VISTA** (Meingast+2016) | All (`N = 132`) | `+0.616` | `+0.795` | `+0.459` | `-0.165` | `+0.228` |
-| **JWST/NIRCam** (Luhman 2024 T2, `<100 mas`) | Faint (`N = 131`) | — | `+0.683 ± 0.234` (`F158−F162M_AB`) | — | — | — |
-| **JWST/NIRCam** (Clean `w_core/w_ann > 0.7`, `19.5–21.0`) | Clean (`N = 23`) | — | `+0.626 ± 0.094` (`F158−F162M_AB`) | — | — | — |
-
-**Practical Impact & Passband-Term Caveat:**
-- Differential NIR colors largely cancel the `+0.45–0.67 mag` overall offset, leaving **`Δ(F158 − F213) ≈ +0.108 mag`** (`+0.061 mag` at faint unclipped mags) and **`Δ(F106 − F158) ≈ −0.137 mag`** vs. VLT/HAWK-I. Because simple log-$`\lambda`$ relations (especially blueward `F106` extrapolation) do not isolate spectral-type or extinction-dependent passband color terms, these empirical shifts serve as approximate commissioning anchors pending spectrophotometric passband synthesis ([Valency Review Tracker](Orion-M42-Manuscript-and-Valency-Review)).
-- In our [107-Entry Substellar Catalog](Orion-M42-Substellar-Candidate-Catalog), we report **both** native `RomanCAL 1.2.0` `F213` AB magnitudes and HAWK-I zero-point-anchored `F213_zp = F213 − 0.45` mag.
-
-## 5. `F146` $`Q_{\rm H_2O}`$ Commissioning Caveat
-Visual vetting of Tier A (`Q_H2O`) cutouts showed that commissioning `F146` L3 dither-smearing along the southern overlap strip (`~0.31 mag` scatter) exceeds the subtle `~0.04–0.15 mag` 1.4 µm water-absorption dip across the ultra-wide `F146` (`0.93–2.00 µm`) passband. Consequently, our primary substellar selection uses clean `F062`-dropout + `F106/F158/F213` colors calibrated directly against Honaker et al. (2026), with single-exposure L2 `F146` PSF fitting or `G150` grism spectroscopy recommended for direct steam-band confirmation.
+**More:** [Overview](Orion-M42-Roman-First-Images-Overview) · [Dropout Catalog](Orion-M42-Dropout-Catalog) · [Manuscript and Reviews](Orion-M42-Manuscript-and-Valency-Review)

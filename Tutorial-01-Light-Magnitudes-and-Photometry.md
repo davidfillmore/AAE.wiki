@@ -19,7 +19,7 @@ Hold a poker in a forge: first it glows dull red (cool), then orange, then brigh
 - **Hot massive O stars (`35,000 K`, like $`\theta^1`$ Ori C or HD 92206)** pour most of their energy into invisible extreme ultraviolet light, which blasts apart surrounding hydrogen gas and lights up nebulae.
 - **Sun-like stars (`5,780 K`)** peak right in visible green-yellow light (`0.50 μm`).
 - **Red M dwarfs (`3,000 K`)** peak in the near-infrared (`0.97 μm`).
-- **Young brown dwarfs and free-floating planetary-mass objects (`1,500 K`)** peak near **`1.93 μm`**, right in the sweet spot of Roman's `F158`, `F184`, and `F213` infrared filters — while emitting almost zero visible light (`F062` dropouts!).
+- **Young brown dwarfs and free-floating planetary-mass objects (`1,500 K`)** peak near **`1.93 μm`**, right in the sweet spot of Roman's `F158`, `F184`, and `F213` infrared filters — while emitting almost zero visible light (`F062` dropouts!). Ordinary stars behind thick dust look the same, as our [Orion study](Orion-M42-Roman-First-Images-Overview) found.
 - **Warm inner protoplanetary disks (`800 K`)** glow brightest around `3.6 μm`, spilling excess infrared glow into Roman's longest-wavelength filter (`F213`, `2.13 μm`).
 
 [![Blackbody radiation spectra, Roman WFI passbands, and AB magnitude-distance reach](https://raw.githubusercontent.com/davidfillmore/AAE/main/tutorials/figures/tutorial01_planck_roman_filters_and_ab.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@16ff781/tutorials/figures/tutorial01_planck_roman_filters_and_ab.svg)
@@ -77,7 +77,7 @@ m_{\mathrm{AB}} = -2.5\log_{10}\!\left(F_{\mathrm{nJy}} \times 10^{-32}\right) -
 > \Omega_{\mathrm{px}} = \left(\frac{0.0550}{206{,}264.806}\right)^2 = 7.110 \times 10^{-14}\ \mathrm{sr}.
 > ```
 > Since $`1\ \mathrm{MJy} = 10^{15}\ \mathrm{nJy}`$, a pixel value of $`1\ \mathrm{MJy\,sr^{-1}}`$ equals $`10^{15} \times 7.110 \times 10^{-14} = 71.10\ \mathrm{nJy}`$ (`71.02 nJy` for Carina's exact `0.05497″` pixel scale).
-> Thus a faint Orion planetary-mass candidate at **`F213 = 23.0 AB`** has total flux $`F_{\mathrm{nJy}} = 10^{(31.40 - 23.0)/2.5} = 2{,}291\ \mathrm{nJy}`$ (`~32.2 MJy/sr·px`), while Roman's **`F213 = 25.3 AB`** $`5\sigma`$ detection floor corresponds to just **`275 nJy`** (`~3.9 MJy/sr·px`)!
+> Thus a faint source in Orion at **`F213 = 23.0 AB`** has total flux $`F_{\mathrm{nJy}} = 10^{(31.40 - 23.0)/2.5} = 2{,}291\ \mathrm{nJy}`$ (`~32.2 MJy/sr·px`), while Roman's **`F213 = 25.3 AB`** $`5\sigma`$ detection floor corresponds to just **`275 nJy`** (`~3.9 MJy/sr·px`)!
 
 > **Note on AB vs. Vega Offsets:** Because Vega's `9,600 K` A0V photosphere drops steeply ($`F_\nu \propto \lambda^{-2}`$) in the near-infrared, Vega is much fainter in $`F_\nu`$ at `2.13 μm` than at `0.55 μm`. Consequently, infrared AB magnitudes are systematically **fainter (larger)** than Vega magnitudes: $`(m_{\rm AB} - m_{\rm Vega}) \approx +0.91`$ at $`J`$ (`F129`), $`+1.38`$ at $`H`$ (`F158`), and $`+1.85`$ at $`K_s`$ (`F213`). When comparing Roman AB catalogs against ground-based Vega catalogs (`2MASS`, `VLT/HAWK-I`, `VISTA`), we explicitly convert Vega $`\to`$ AB before evaluating zero points.
 
@@ -99,7 +99,7 @@ The **absolute magnitude** $`M`$ is the apparent magnitude an object would have 
 ```
 
 > **Worked Example 1B — Orion vs. Carina Distance Moduli:**
-> - **Orion Nebula (`M42`, $`d = 400\ \mathrm{pc}`$):** $`\mu_{\rm Orion} = 5\log_{10}(400/10) = 5\log_{10}(40) = 8.01\ \mathrm{mag}`$. An unreddened young `~3 M_Jup` PMO with $`M_{\rm F213} \approx 15.0\ \mathrm{AB}`$ appears at $`m_{\rm F213} = 15.0 + 8.01 = 23.01\ \mathrm{AB}`$ — comfortably `2.3 mag` above Roman's `25.3 AB` detection limit!
+> - **Orion Nebula (`M42`, $`d = 400\ \mathrm{pc}`$):** $`\mu_{\rm Orion} = 5\log_{10}(400/10) = 5\log_{10}(40) = 8.01\ \mathrm{mag}`$. An unreddened `3 M_Jup` object of `3 Myr` has $`M_{\rm F213} \approx 14.8\ \mathrm{AB}`$ (ATMO 2020 models) and appears at $`m_{\rm F213} = 14.8 + 8.01 = 22.8\ \mathrm{AB}`$ — comfortably `2.5 mag` above Roman's `25.3 AB` detection limit!
 > - **Carina / NGC 3324 ($`d = 2{,}350\ \mathrm{pc}`$):** $`\mu_{\rm Carina} = 5\log_{10}(2350/10) = 5\log_{10}(235) = 11.86\ \mathrm{mag}`$ (`3.85 mag`, or `~34.5×`, fainter than Orion!). At Carina's distance, Roman's `25.3 AB` reach corresponds to $`M_{\rm F213} \approx 13.4\ \mathrm{AB}`$ (`~11–12` behind $`A_V = 10\text{–}20\ \mathrm{mag}`$), easily detecting embedded Class I protostars and young brown dwarfs down to `~20–75 M_Jup` (`CAR-VLM-01, 02, 07, 09`).
 
 ---

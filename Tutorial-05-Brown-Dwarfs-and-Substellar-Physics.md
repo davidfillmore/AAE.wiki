@@ -2,7 +2,7 @@
 
 > [← Tutorial 4: Star Formation, YSOs & Feedback](Tutorial-04-Star-Formation-YSOs-and-Feedback) · [Tutorial Index](Astrophysics-Tutorial-Index) · **Part 5 of 5**
 
-In our Orion Nebula (`M42`) Roman study, we cataloged **`107` brand-new substellar candidates** — including **`54` visually vetted `Tier1_Gold` planetary-mass point sources** (`~2–12 M_Jup`) — and delivered the first in-flight benchmark of Honaker et al. (2026) Roman color polynomials. What physically separates a true star from a **brown dwarf** or a **free-floating planetary-mass object (PMO)**? Why do they cool forever instead of shining for billions of years? And how do water vapor and methane sculpt their Roman near-infrared colors? This final tutorial derives the **Hydrogen-Burning Limit (`0.075 M_sun`)** from quantum mechanics and gravity, explains cool substellar atmospheres, and summarizes the statistical tests used across both AAE studies.
+In our Orion Nebula (`M42`) Roman study we searched for new brown dwarfs and planetary-mass objects and found that [most of the faint red sources are background stars and galaxies](Orion-M42-Roman-First-Images-Overview). What physically separates a true star from a **brown dwarf** or a **free-floating planetary-mass object (PMO)**? Why do they cool forever instead of shining for billions of years? And how do water vapor and methane sculpt their Roman near-infrared colors? This final tutorial derives the **Hydrogen-Burning Limit (`0.075 M_sun`)** from quantum mechanics and gravity, explains cool substellar atmospheres, and summarizes the statistical tests used across both AAE studies.
 
 ---
 
@@ -64,7 +64,8 @@ Honaker, Gizis & Rothermich et al. (2026; `arXiv:2612.08216`) calibrated synthet
 > **Worked Example 5A — Spectral Typing an Orion Young PMO:**
 > For a `1–2 Myr` young `L3` planetary-mass object ($`s = 13`$, mass $`\sim 5\text{–}7\,M_{\rm Jup}`$):
 > - `AAE-T5-1` predicts intrinsic Roman colors $`(F158 - F213)_0 = -0.4991 + 0.06793(13) = +0.384\ \mathrm{mag}`$ and $`(F106 - F158)_0 = -1.6614 + 4.3737 - 1.5976 = +1.115\ \mathrm{mag}`$.
-> - Across `12` disk-free `JWST/NIRSpec` spectroscopically typed ONC brown dwarfs (`M6.5–L2`), our in-flight Roman `PID 1083` measurements matched `AAE-T5-1` to **`+0.081 ± 0.104 mag`** after VLT/HAWK-I zero-point anchoring — validating the theoretical polynomial to within `0.008 mag` of its published synthetic scatter!
+> - In flight, `11` ONC brown dwarfs with `JWST/NIRSpec` spectra and verified Roman photometry are **`0.21 ± 0.06 mag`** redder in `F158 − F213` than `AAE-T5-1` and agree in `F106 − F158` (`0.01 ± 0.11 mag`). Part of the offset may be photometric.
+> - **Colors alone do not identify such an object.** An ordinary star behind dust can have the same colors. In our Orion study, simulated background sources received the same spectral types as the real ones.
 
 ### 2.3 Exact Non-Parametric Statistical Tests Used in Our AAE Studies
 Because astrophysical distributions (extinctions, disk excesses, radial distances) are rarely Gaussian, we rely on exact distribution-free tests:
@@ -75,11 +76,13 @@ Because astrophysical distributions (extinctions, disk excesses, radial distance
 P(a) = \frac{\binom{a+b}{a}\binom{c+d}{c}}{\binom{N}{a+c}}.
 ```
 
-Summing $`P`$ over all tables at least as extreme gave **`p = 0.0016`** for Orion's Trapezium disk drop (`4/44 = 9.1%` vs. `46/137 = 33.6%`).
+Summing $`P`$ over all tables at least as extreme gave **`p = 0.0016`** for an apparent drop of the disk fraction near Orion's Trapezium (`4/44 = 9.1%` vs. `46/137 = 33.6%`).
 
-- **Spearman Rank Correlation $`\rho_S`$:** Evaluates the Pearson correlation between the *ranks* of two variables, testing any monotonic relationship without assuming linearity (Orion disk excess vs. projected radius: $`\rho_S = +0.276, p = 3.9 \times 10^{-6}`$).
+> **A small p-value does not make a result right.** This drop was not real. Light lost in [misaligned images](Orion-M42-Commissioning-QA-and-Zero-Point-Audit) looked like disk emission, mostly in the outer region. With verified photometry the counts are `3/42 = 7%` and `5/59 = 8%`, and `p = 1.0`. The test rules out chance, not an error in the data.
+
+- **Spearman Rank Correlation $`\rho_S`$:** Evaluates the Pearson correlation between the *ranks* of two variables, testing any monotonic relationship without assuming linearity (Orion disk excess vs. projected radius, verified photometry: $`\rho_S = -0.05, p = 0.53`$, i.e. no trend).
 - **Mann–Whitney $`U`$ Test:** Tests whether one sample is stochastically shifted relative to another by ranking all pooled observations (Carina Class I vs. Gaia DR3 spatial shift across $`d_{\rm front}`$: **`p = 2.3 × 10⁻¹⁵`**!).
-- **Poisson Counting Error & Extragalactic Contamination Caveat:** A zone containing $`N`$ independent YSOs over area $`A`$ has surface density $`\Sigma = N/A \pm \sqrt{N}/A`$. Crucially, at faint `F213 = 22–24 AB`, compact dusty starburst galaxies at redshifts $`z \sim 1\text{–}3`$ can look PSF-like and red — which is why all photometric PMO candidates require spectroscopic (`1.4 μm` $`\mathrm{H}_2\mathrm{O}`$ / `Roman G150` / `JWST NIRSpec`) or multi-epoch proper-motion confirmation!
+- **Poisson Counting Error & Extragalactic Contamination Caveat:** A zone containing $`N`$ independent YSOs over area $`A`$ has surface density $`\Sigma = N/A \pm \sqrt{N}/A`$. Crucially, at faint `F213 = 22–24 AB`, ordinary stars behind a dusty cloud and compact dusty starburst galaxies at redshifts $`z \sim 1\text{–}3`$ can look PSF-like and red — which is why all photometric PMO candidates require spectroscopic (`1.4 μm` $`\mathrm{H}_2\mathrm{O}`$ / `Roman G150` / `JWST NIRSpec`) or multi-epoch proper-motion confirmation!
 
 ---
 
@@ -187,7 +190,7 @@ Because the degenerate interior is nearly isothermal/adiabatic up to the radiati
 \frac{\mathrm{d}T_c}{T_c^5} \propto -\mathrm{d}t \implies T_c^{-4} \propto t \implies T_c(t) \propto t^{-1/4}, \qquad L(t) \propto T_c^5 \propto t^{-5/4}, \qquad T_{\mathrm{eff}}(t) \propto t^{-5/16}.
 ```
 
-**Observational Consequence:** Over a `1,000×` increase in age (from **`2 Myr`** in Orion to **`2 Gyr`** in the Galactic field), `AAE-T5-12` predicts a brown dwarf or PMO dims by **`1000^{5/4} ≈ 5,600×`** (nearly **`9.4 magnitudes`**!) and cools by a factor of `~8.6×` in $`T_{\rm eff}`$! That exact $`t^{-5/4}`$ cooling law is why Roman can directly image `~2–12 M_Jup` free-floating planetary-mass worlds across Orion's `1–2 Myr` nursery at `F213 = 21–24 AB`!
+**Observational Consequence:** Over a `1,000×` increase in age (from **`2 Myr`** in Orion to **`2 Gyr`** in the Galactic field), `AAE-T5-12` predicts a brown dwarf or PMO dims by **`1000^{5/4} ≈ 5,600×`** (nearly **`9.4 magnitudes`**!) and cools by a factor of `~8.6×` in $`T_{\rm eff}`$! That exact $`t^{-5/4}`$ cooling law is why free-floating objects of a few Jupiter masses in Orion's `1–3 Myr` nursery would be bright enough for Roman (`3 M_Jup` at `F213 ≈ 21–23 AB`)!
 
 ---
 

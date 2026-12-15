@@ -1,40 +1,43 @@
-# Orion Nebula (`M42` / `PID 1083`) — Preprint Manuscript & Valency Review Tracker
+# Orion Nebula (`M42` / `PID 1083`): Manuscript and Reviews
 
-> **Manuscript:** *Deep Substellar and Planetary-Mass Candidates in the Orion Nebula Cluster from Nancy Grace Roman Space Telescope Commissioning Observations*  
+> **Manuscript:** *Faint Optical Dropouts in the Orion Nebula Cluster from Roman Commissioning Observations: A Background-Dominated Sample*  
 > **Author:** David Fillmore (`fillmore@ucar.edu`) — ¹NSF National Center for Atmospheric Research · ²NASA Langley Research Center  
-> **Latest Draft (v0.1.1-prep, 9 pages):** [`orion_substellar_roman.pdf`](https://github.com/broomfield-digital/Roman/blob/main/explorations/orion_m42/manuscript/orion_substellar_roman.pdf) · [`orion_substellar_roman.tex`](https://github.com/broomfield-digital/Roman/blob/main/explorations/orion_m42/manuscript/orion_substellar_roman.tex)  
-> **Valency Review Archive:** [`valency_review_v0.1.0_verbatim.md`](https://github.com/broomfield-digital/Roman/blob/main/explorations/orion_m42/reviews/valency_review_v0.1.0_verbatim.md) · [`VALENCY_REVIEW_TRACKER.md`](https://github.com/broomfield-digital/Roman/blob/main/explorations/orion_m42/reviews/VALENCY_REVIEW_TRACKER.md)
+> **Version:** draft v0.2.0 (December 15, 2026, 10 pages). Its results, scripts, and tables are public in [`roman/orion_m42`](https://github.com/davidfillmore/AAE/tree/main/roman/orion_m42).  
+> **Earlier version:** v0.1.0 (December 14, 2026), *Deep Substellar and Planetary-Mass Candidates in the Orion Nebula Cluster from Nancy Grace Roman Space Telescope Commissioning Observations*. **Its main conclusion is withdrawn.**
 
 ---
 
-## 1. Manuscript & SI Use Disclosure Status (Dec 14, 2026)
+## 1. What Changed Between the Versions
 
-- **Affiliations & Contact:** Primary affiliation set to **NSF National Center for Atmospheric Research** (`fillmore@ucar.edu`), secondary affiliation **NASA Langley Research Center**.
-- **Acknowledgments & SI Use Disclosure:** Acknowledges support through [Google AI Antigravity Science Support](https://antigravity.google/use-cases/science/) (access to [Google Antigravity](https://antigravity.google/) and Google DeepMind frontier Gemini models for non-commercial scientific research), noting use of **Gemini 4 Neon** for analysis code and vector figure generation, web-based literature research, and bibliography compilation.
-- **Peer Review:** Submitted draft `v0.1.0` to **Valency Hub** (`submission=77f7a2e6-926f-4456-bfea-a4ea27ef8b78`) and received a comprehensive **Valency Review v0.1.0** report (2 Strengths, 12 Major Weaknesses, 12 Requested Changes).
+Version 0.1.0 presented 107 faint red sources as new substellar candidates. The Valency Hub review (12 items) and an internal consistency review (6 items) pointed out that nothing in the selection separates a young substellar object from a reddened background star. Version 0.2.0 answers every item with new analysis, and the analysis reverses the conclusion: most of the sources are background stars and galaxies.
+
+The reviews did not ask about one further problem, which the new tests revealed: parts of the public mosaics combine [misaligned images](Orion-M42-Commissioning-QA-and-Zero-Point-Audit#1-misaligned-images-inside-the-mosaics). Several results of v0.1.0 came from light lost there.
+
+## 2. Outcome of the Valency Review
+
+| Item | Request | Outcome |
+|---|---|---|
+| **W1** | Separate the apparent magnitude limit from intrinsic luminosity | Done. With calibrated zero points, 141 of 142 sources would be fainter than `M_F213` = 11.2 at the distance of the cluster. Masses hold only for members. |
+| **W2** | Distinguish initial and vetted samples; inspect the remaining 46 sources | All 107 were inspected blind, mixed with known stars and artifacts. They are real, compact sources and are no longer presented as candidates. |
+| **W3** | Define the spike filter for sources with no core contrast | This occurs for 6 of 6,227 entries, none of them a dropout. |
+| **W4** | Measure what the spike filter misses | Ridges narrower than a star can pass (7 to 34%). Stricter versions reject none of the 44 verified dropouts. |
+| **W5** | Treat the extinction map as uncertain | 35% of single stars exceed the map by more than 2σ. It is not an upper limit. |
+| **W6** | Specify and test the color calibration | Plausible calibrations change the class of 27 to 57 sources. Only 39 of 111 keep their class in all tests. |
+| **W7** | Separate reddening from the intrinsic colors of stars | The $`R_V`$ measurement is withdrawn. The slope allows both 3.1 and 5.5. |
+| **W8** | Validate the zero points with real passbands | Offsets are 0.26 to 0.42 mag, of which 0.06 to 0.13 mag is our own aperture correction. |
+| **W9** | Document and validate the extinction map | Rebuilt and tested on stars with known extinction. The sampling error is 1.3 mag per pixel, not 0.27. |
+| **W10** | Test the alignment of the filters with withheld stars | In verified zones 96 to 99% are found, within 22 to 29 mas. This test exposed the misaligned images. |
+| **W11** | Estimate the contamination with a control field | 38 ± 6 background sources expected, 44 observed. JWST water-band data give a late-type fraction of 11% (5–23%). |
+| **W12** | Validate the statistics of wide pairs | 0.8 to 1.3 chance pairs are expected. The proposed pair #262 + #1183 is withdrawn. |
+
+The internal review asked, among other things, for fits that allow a source to be an ordinary star. 41 of the 44 verified dropouts fit one.
+
+## 3. Use of AI
+
+The manuscript discloses the following:
+- **Gemini 4 Neon** (within Google Antigravity, with support from [Google AI Antigravity Science Support](https://antigravity.google/use-cases/science/)) assisted with analysis code, vector figures, literature research, and the bibliography.
+- **Claude Fable 5.2** (Anthropic, through Claude Code) carried out the internal review of v0.1.0 and the reanalysis for v0.2.0: it wrote and ran the scripts, produced the figures, and drafted the text. The two readers of the blind inspection and the referee of an internal check were separate instances of the same model.
 
 ---
 
-## 2. Valency Review v0.1.0 — Resolution Status
-
-Every wording, specification, and methodological-qualification issue solvable from the existing codebase and committed tables has been addressed immediately in `orion_substellar_roman.tex` / `.pdf` (commit `242cd67`). Computational re-analyses requiring the raw L3/L4 Roman coadds on `/Volumes/Io/Roman` and the `roman` Conda environment are tracked for `v0.2.0` on the archive workstation.
-
-| ID | Raised Issue | Status | Addressed Now (Text & Code Specifications) | Queued for `v0.2.0` Re-Analysis (Archive Workstation) |
-|---|---|---|---|---|
-| **W1 / C1** | Apparent `F213 ≥ 20.2` cut vs. intrinsic luminosity bound | Partial | Clarified `F213 ≥ 20.2` and `M_F213,dered ≥ 11.2` (NICER `A_V`, native scale) are two separate cuts; added exact Phase 6 fitted `M_F213,0` ranges on both native (`11.50–15.87`; `133/142 ≥ 12.0`) and ZP-anchored (`11.05–15.42`; `111/142 ≥ 12.0`) scales. | Apply finalized intrinsic luminosity cut on passband-calibrated fitted `M_F213,0` and update isochrone mass bounds. |
-| **W2 / C2** | `107` headline includes 4 rejected artifacts & non-substellar classes | Partial | Strictly distinguished **107 initial unmatched detections** (`72` outside JWST) → **103 surviving** (`70` outside JWST; `61` visually audited, `46` uninspected) → **76 surviving young-substellar/`F106`-dropout candidates** (`55` Gold + `2` Silver vetted incl. `#1183`) vs. **27 `Tier3A`/`Tier3B`** alternative-interpretation sources. | Visually inspect the remaining `46` uninspected unmatched detections (`19` `Tier1C` + `27` `Tier3A`/`3B`) on L3 cutouts. |
-| **W3 / C3** | Ridge veto Eq. (1) undefined/reversed for nonpositive core contrast | Partial | Updated Eq. (1) to the exact implemented piecewise rule (`R_ridge = 1.0` when `I_core,90 − I_sky ≤ 0`), finite-pixel/wedge minimums, and Gaia `RUWE < 2.0` protection. | Audit exact counts of nonpositive-contrast / indeterminate detections in the 6,227-source master parquet and add a core-contrast SNR precondition. |
-| **W4 / C4** | `30°`-wedge median veto can miss narrow diffraction spikes | Partial | Replaced "ultra-clean" phrasing with "spike-vetoed" and documented the narrow-spike blind spot corroborated by `2/60` (`3.3%`) visual filament/spike leakage (`#2961`, `#3407`). | Run synthetic narrow-spike/filament & PSF injection tests on L3 coadds; evaluate adding an upper-percentile or finer-wedge ridge metric. |
-| **W5 / C5** | NICER map is not a strict sightline upper bound | Partial | Reframed the `~49″` NICER map as an uncertain beam-averaged sightline reference (noting foreground dilution, dense-core incompleteness, and OMC-1 stars reaching `A_V = 43` vs. `23.3` map peak). | Refit all 142 candidates with broadened/uncertain sightline priors and flat unconstrained `A_V ∈ [0, 24]`; report `SptN`, `A_V`, and class shifts. |
-| **W6 / C6** | Candidate color zero-point treatment unspecified | Partial | Stated explicitly that Phase 6 fits and `Q_YHK` use **native `RomanCAL 1.2.0` colors** and noted the `+0.372 mag` systematic `Q_YHK` shift under full HAWK-I color shifts (`−0.137`, `+0.108`). | Re-run candidate fitting and `Q_YHK` across validated color-ZP calibrations, propagating correlated ZP covariance and reporting class migrations. |
-| **W7 / C7** | Reddening slope not isolated from intrinsic stellar locus; correlated `F106` errors | Partial | Corrected "orthogonal" → **reduced major axis (RMA)** regression, added OLS slopes (`0.754` outer, `0.726` all-field), and qualified the formal `6.0σ` scatter as statistical only prior to intrinsic-locus and `F106` covariance modeling. | Refit extinction slope with spectroscopic/control intrinsic colors and full $`2\times 2`$ color-error covariance (`Cov = −σ²_F106`) across G23 & F99. |
-| **W8 / C8** | Cross-filter log-$`\lambda`$ comparisons mix ZP offsets with color terms | Partial | Documented the exact log-$`\lambda`$ formulas (including linear blueward extrapolation for `F106`) and qualified empirical shifts as approximate commissioning anchors. | Synthesize Roman, HAWK-I, VISTA, and JWST passbands from flux-calibrated stellar/BD spectra across `T_eff` and `A_V` to isolate pure ZPs. |
-| **W9 / C9** | NICER map construction insufficiently specified | Partial | Fully documented tracer cuts (`1,529`), `c_0 = (2.694, 0.220, −0.251)`, diagonal `σ_int = (0.45, 0.16, 0.10)`, G23 slopes, `K = 16` adaptive kernel `σ_loc = max(28″/2.355, 0.75 d_8)`, weights, and `45″` mask (noting off-diagonal covariance omitted). | Upgrade to full off-diagonal NICER covariance and validate map uncertainties against JWST/NIRSpec & APOGEE spectroscopic `A_K`. |
-| **W10 / C10** | Inter-band registration lacks specification & independent validation | Partial | Documented full Phase 1 & 1c parameters (`K`-NN warp, outlier cuts, peak recentering), clarified `17.3–57.3 mas` are **leave-one-out out-of-sample MAD residuals**, and cited faint-dropout centroid offsets (`27.0–30.7 mas`) and JWST dropout matches (`36.6 mas`). | Report position- and magnitude-binned withheld-star holdout residuals per tile/filter and run synthetic faint-dropout L3 injection tests. |
-| **W11 / C11** | Archival non-matches do not quantify residual contamination | Partial | Clarified that zero SIMBAD/COUP matches exclude only *previously cataloged* contaminants and noted unquantified uncataloged compact-galaxy/background contamination. | Apply identical pipeline cuts to an off-cloud Roman WFI control field (attenuated by ONC `A_V` & completeness) + Galactic background model. |
-| **W12 / C12** | Wide-pair null lacks selection-function control & pair recovery | Partial | Specified the one-sided upper-tail probability & MC SE (`p = P(N_MC ≥ 1) = 0.623 ± 0.028`, 300 trials) and reframed it as a preliminary unmasked consistency check. | Run `N_MC = 10,000` footprint- & completeness-masked simulations across jitter scales + azimuthal shells, plus artificial-pair L3 injections for a completeness-adjusted binary upper limit. |
-
----
-
-## 3. Related Orion M42 Wiki Pages
-- [Orion M42 Overview](Orion-M42-Roman-First-Images-Overview) · [Commissioning QA & Zero-Point Audit](Orion-M42-Commissioning-QA-and-Zero-Point-Audit) · [Honaker+2026 In-Flight Benchmark](Orion-M42-Honaker-2026-In-Flight-Benchmark) · [107-Entry Substellar Catalog](Orion-M42-Substellar-Candidate-Catalog) · [60-Candidate Visual Vetting Galleries](Orion-M42-Visual-Vetting-Galleries)
+**More:** [Overview](Orion-M42-Roman-First-Images-Overview) · [Data Quality](Orion-M42-Commissioning-QA-and-Zero-Point-Audit) · [Dropout Catalog](Orion-M42-Dropout-Catalog)

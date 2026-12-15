@@ -11,7 +11,7 @@ Even an infinitely distant, point-like star never lands in a single pixel. Wave 
 ### Why Stars Aren't Points (Airy Disks & Diffraction Spikes)
 If you inspect a bright star at high magnification through a backyard reflector on a calm night, you see a tiny bright central bullseye (the **Airy disk**) surrounded by faint concentric rings — plus straight **diffraction spikes** radiating outward.
 - **The bullseye comes from the circular mirror:** Light behaves as a wave, so passing through a circular aperture of diameter $`D`$ creates an interference pattern whose size grows with wavelength $`\lambda`$ and shrinks with mirror size $`D`$. On Roman's `2.36 m` mirror, stars are sharper in visible `F062` (`0.066″`) than in near-infrared `F213` (`0.227″`).
-- **The spikes come from the secondary mirror struts:** A Newtonian telescope with a 4-vane spider makes 4 spikes (`90°` apart). Roman uses a **6-strut** support geometry (like JWST's hexagonal symmetry), creating **6 prominent diffraction spikes** (`60°` apart) around bright O stars like $`\theta^1`$ Ori C! Because automated source finders mistake bright knots along these spikes for real faint stars, our Orion pipeline uses a **6-pair opposite-wedge azimuthal veto** to strip out `2,930` fake spike detections cleanly.
+- **The spikes come from the secondary mirror struts:** A Newtonian telescope with a 4-vane spider makes 4 spikes (`90°` apart). Roman uses a **6-strut** support geometry (like JWST's hexagonal symmetry), creating **6 prominent diffraction spikes** (`60°` apart) around bright O stars like $`\theta^1`$ Ori C! Because automated source finders mistake bright knots along these spikes for real faint stars, our Orion pipeline uses a **6-pair opposite-wedge azimuthal veto** to reject `2,930` detections, at the cost of `1.6%` of the real stars.
 
 ### Measuring a Star's Brightness: The "Bullseye & Moat" Method
 To measure a star's flux on a digital image (**aperture photometry**), you draw two concentric circles around the star:
@@ -68,7 +68,7 @@ Converting fractional flux uncertainty $`\sigma_F / F = (\mathrm{S/N})^{-1}`$ to
 
 > **Worked Example 2A — Significance Cuts in Our Catalogs:**
 > - A **`5σ`** detection limit (`F213 = 25.3 AB` in Carina) corresponds to $`\sigma_m = 1.0857 / 5 = 0.217\ \mathrm{mag}`$.
-> - Our strict **`10σ`** color-selection threshold (`SNR >= 10` in Orion's 142 Tier B substellar candidates) ensures photometric precision $`\sigma_m \le 0.109\ \mathrm{mag}`$ per band, so color uncertainties stay below $`\sqrt{2}\times 0.109 \approx 0.15\ \mathrm{mag}`$.
+> - Our strict **`10σ`** color-selection threshold (`SNR >= 10` for Orion's 142 `F062`-dropouts) ensures photometric precision $`\sigma_m \le 0.109\ \mathrm{mag}`$ per band, so color uncertainties stay below $`\sqrt{2}\times 0.109 \approx 0.15\ \mathrm{mag}`$.
 
 ### 2.3 Astrometry: Parallax, Proper Motion & Tangent-Plane Matching
 As Earth orbits the Sun (baseline $`a_\oplus = 1\ \mathrm{AU}`$), a star at distance $`d`$ traces an annual **parallax** ellipse of semi-major axis $`\varpi`$:

@@ -1,18 +1,18 @@
 # Carina / NGC 3324 (`PID 1059`) — `RomanCAL 1.2.0` Commissioning QA & `Background2D` Dark-Pillar Audit
 
-Comparing **Carina `PID 1059`** (observed 23 Oct 2026, reference file `roman_wfi_photom_0098.asdf`) directly against our earlier **Orion `PID 1083`** audit (observed 8 Oct 2026, `roman_wfi_photom_0097.asdf`) reveals both a **dramatic two-week calibration leap** and a **critical H II-region PDR pipeline pitfall** that every `RomanCAL 1.2.0` L4 catalog user must guard against.
+Comparing **Carina `PID 1059`** (observed 23 Oct 2026, reference file `roman_wfi_photom_0098.asdf`) directly against our earlier **Orion `PID 1083`** audit (observed 8 Oct 2026, `roman_wfi_photom_0097.asdf`) reveals both **smaller zero-point offsets in the infrared** and a **critical H II-region PDR pipeline pitfall** that every `RomanCAL 1.2.0` L4 catalog user must guard against.
 
 ---
 
-## 1. Astrometry, PSF Sharpness & `photom_0098` Zero-Point Leap
+## 1. Astrometry, PSF Sharpness & `photom_0098` Zero Points
 
 | Metric | Orion `PID 1083` (Oct 8, `photom_0097`) | Carina `PID 1059` (Oct 23, `photom_0098`) |
 |---|---|---|
-| Raw L4 Astrometry vs. Gaia DR3 | `0.05″–0.35″` piecewise per-SCA jumps | **`12–28 mas`** across all 4 tiles & 8 bands (zero SCA jumps!) |
+| Raw L4 Astrometry vs. Gaia DR3 | `0.05″–0.35″` piecewise per-SCA jumps; parts of the mosaics combine images [misaligned by up to `1.7″`](Orion-M42-Commissioning-QA-and-Zero-Point-Audit) | **`12–28 mas`** across all 4 tiles & 8 bands (zero SCA jumps!) |
 | Post-Shift Residual vs. Gaia DR3 | `31.4 mas` (local RBF warp required) | **`7.9–18.6 mas`** (`<0.35 px`) via a single scalar tile shift |
 | Direct L3 PSF Core FWHM | `0.20″–0.24″` (bright-core `NaN` holes) | **`0.193″` (`F062`) → `0.239″` (`F213`)** (`0` medium-star `NaN` holes) |
 | Median 5σ Point-Source Depth | `24.6–25.7 AB` | **`25.31–26.60 AB`** (`~4.5 mag` deeper than VLT/HAWK-I) |
-| Faint AB Zero-Point Offset vs. Ref | `+0.45` to `+0.67 mag` | **`+0.12` to `+0.26 mag`** (`F158−F213` flat to **`-0.008 mag`**!) |
+| Faint AB Zero-Point Offset vs. Ref | `+0.26` to `+0.42 mag` (revised December 15) | **`+0.12` to `+0.26 mag`** (`F158−F213` flat to **`-0.008 mag`**!) |
 
 Benchmarked against `7,135` Preibisch et al. (2014) VLT/HAWK-I stars and `916` color-controlled Gaia DR3 stars (binned on Roman magnitude to avoid Eddington bias on shallower ground catalogs), all four anchor bands (`F062, F129, F158, F213`) exhibit a mild `+0.10–+0.15 mag` bump across `16.5–19.0 AB` tracing `RomanCAL`'s inverse-variance weight / PSF core transition, before settling onto a clean, flat faint plateau (`19–21.5 AB`):
 
@@ -23,6 +23,8 @@ Benchmarked against `7,135` Preibisch et al. (2014) VLT/HAWK-I stars and `916` c
 - Differential NIR color zero points (`N = 3,726`): `d(F129 − F158) = +0.058 mag`, **`d(F158 − F213) = -0.008 mag`**.
 
 [![8-Band Completeness, photom_0098 ZP Audit & PSF Sharpness](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/carina_ngc3324/outputs/figures/fig02_carina_photometry_and_zp_audit.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@16ff781/roman/carina_ngc3324/outputs/figures/fig02_carina_photometry_and_zp_audit.svg)
+
+*The grey band labeled "Orion PID 1083" shows our first estimate for Orion (`0.45–0.67 mag`), since revised to `0.26–0.42 mag`.*
 
 ---
 
