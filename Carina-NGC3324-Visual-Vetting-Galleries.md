@@ -1,5 +1,7 @@
 # Carina / NGC 3324 — Outflow Close-Ups & 30-Source Visual Cutout Vetting Atlas
 
+> **Superseded (December 15, 2026).** This page belongs to the first version of the study and shows results that have been withdrawn. Tests with a control field and with JWST confirm an infrared excess for 3 of the 29 sources (`CAR-CI-05`, `-06`, `-10`) and leave 3 as candidates (`CAR-CI-11`, `-12`, `-13`). Another 19 are undecided, and 4 are withdrawn. **Use the [current catalog](Carina-NGC3324-Candidate-Catalog) and the [overview](Carina-NGC3324-Cosmic-Cliffs-Overview).**
+
 Every flagship candidate in our [Master Discovery Catalog](Carina-NGC3324-Master-Discovery-Catalog) was directly audited pixel-by-pixel across `4.5″ × 4.5″` multi-band cutouts (`F062` optical dropout proof, `F129`, `F158`, `F184`, `F213`) plus an `11″ × 11″` wide `F213` context frame to catch diffraction spikes, glare, or nebular knots (**`29 / 30` passed**; `CAR-VLM-03` caught and rejected for a diagonal diffraction spike).
 
 ---

@@ -31,7 +31,7 @@ Background sources are therefore the majority (96% probability). About 9 of the 
 Objects cooler than about 2,850 K have water vapor in their atmospheres, which absorbs light near 1.4 and 1.9 µm. Dust cannot imitate this. Archival JWST and HST images cover 64 of the 142 dropouts in suitable filters.
 
 - **13 of 64 show water absorption.** Corrected for measurement errors, the JWST data imply that 11% (5–23%) of the measured dropouts are cool objects.
-- **None of the 13 is a secure new object.** Six were already listed from JWST images (Luhman 2024) and five from HST images (Robberto et al. 2020). The other two, #2947 and #1719, are 1.3σ and 0.9σ above the limit, which chance alone can explain.
+- **None of the 13 is a secure new object.** Six were already listed from JWST images (Luhman 2024) and five from HST images (Robberto et al. 2020). The other two, #2947 and #1719, are 1.3σ and 0.9σ above the limit, which chance alone can explain. In a second water band, #2947 shows a weak signal as well. The chance that it is a cool object is 10 to 50%. Only a spectrum can decide.
 
 [![Water absorption in JWST and HST photometry](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/orion_m42/outputs/figures/fig19_water_band_tests.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@5f2b98d/roman/orion_m42/outputs/figures/fig19_water_band_tests.svg)
 

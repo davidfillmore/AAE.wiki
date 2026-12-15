@@ -18,10 +18,9 @@
 ---
 
 ### Carina / NGC 3324 (`PID 1059`)
-- [Overview: 7-Band Dust Law & Triggered SF](Carina-NGC3324-Cosmic-Cliffs-Overview)
-- [Commissioning QA & Background2D Audit](Carina-NGC3324-Commissioning-QA-and-Background2D-Audit)
-- **[29-Source Master Discovery Catalog](Carina-NGC3324-Master-Discovery-Catalog)**
-- **[Outflow Close-Ups & Visual Galleries](Carina-NGC3324-Visual-Vetting-Galleries)**
+- **[Overview: What JWST Confirms](Carina-NGC3324-Cosmic-Cliffs-Overview)**
+- [Data Quality](Carina-NGC3324-Commissioning-QA-and-Background2D-Audit)
+- [Young Stars and Candidates](Carina-NGC3324-Candidate-Catalog)
 
 ---
 
@@ -34,7 +33,5 @@
 ---
 
 ### Direct Downloads
-- [Carina 29 Vetted Discoveries CSV](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/carina_ngc3324/outputs/tables/carina_ngc3324_master_vetted_catalog.csv)
-- [Carina 239 L3-Verified YSOs CSV](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/carina_ngc3324/outputs/tables/carina_ngc3324_yso_8band_full.csv)
-- [Carina Walkthrough Notebook](https://github.com/davidfillmore/AAE/blob/main/roman/carina_ngc3324/carina_ngc3324_walkthrough.ipynb)
+- [Carina Catalog CSV](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/carina_ngc3324/outputs/tables/carina_ngc3324_candidates_revised.csv)
 - [Orion Dropout Catalog CSV](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/orion_m42/outputs/tables/orion_m42_f062_dropouts_revised.csv)

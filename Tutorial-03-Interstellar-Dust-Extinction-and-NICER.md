@@ -223,7 +223,7 @@ M_{\mathrm{gas}} = \left(\frac{\Sigma_{\mathrm{gas}}}{A_V}\right) d^2 \iint \max
 ```
 
 > **Worked Example 3B — Weighing Carina's Cosmic Cliffs:**
-> Integrating `AAE-T3-18` across our `15.3″` (`0.17 pc`) Carina NICER map (`6.2 × 6.2 pc = 38.4 pc²` at `d = 2,350 pc`, peaking at `A_V = 28.6 mag`) gives **`M_gas ≈ 3,511 M_sun`** of total molecular gas, of which **`1,849 M_sun` (`53%`)** sits inside the compressed dense wall ($`A_V \ge 10\ \mathrm{mag}`$) feeding the burst of triggered Class I protostars!
+> Integrating `AAE-T3-18` across our `15.3″` (`0.17 pc`) Carina NICER map (`6.2 × 6.2 pc = 38.4 pc²` at `d = 2,350 pc`, peaking at `A_V = 28.6 mag`) gives **`M_gas ≈ 3,511 M_sun`** of total molecular gas, of which **`1,849 M_sun` (`53%`)** sits inside the dense wall ($`A_V \ge 10\ \mathrm{mag}`$), where new stars can form.
 
 ---
 

@@ -1,12 +1,14 @@
 # Carina / NGC 3324 — Master Visually Vetted Discovery Catalog (`29 PASS / 1 REJECT`)
 
+> **Superseded (December 15, 2026).** This page belongs to the first version of the study and shows results that have been withdrawn. Tests with a control field and with JWST confirm an infrared excess for 3 of the 29 sources (`CAR-CI-05`, `-06`, `-10`) and leave 3 as candidates (`CAR-CI-11`, `-12`, `-13`). Another 19 are undecided, and 4 are withdrawn. **Use the [current catalog](Carina-NGC3324-Candidate-Catalog) and the [overview](Carina-NGC3324-Cosmic-Cliffs-Overview).**
+
 This catalog lists all **29 eyeball-vetted Grade A/A+ Roman Space Telescope discoveries** (`30` inspected across Visual Vetting Galleries A, B, and C) selected from our `239` local-annulus L3-verified YSOs and `36` extreme `F129`-dropout embedded sources in **NGC 3324 / Gum 31 (`PID 1059`)**.
 
 - **Direct CSV Downloads:**
   - [Master 30-Source Visually Vetted Catalog (`29 PASS / 1 REJECT`)](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/carina_ngc3324/outputs/tables/carina_ngc3324_master_vetted_catalog.csv)
   - [Full 239-Source 8-Band L3-Verified YSO Catalog](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/carina_ngc3324/outputs/tables/carina_ngc3324_yso_8band_full.csv)
 - **Visual Proof:** [Inspect All 30 Cutouts & Outflow Close-Ups](Carina-NGC3324-Visual-Vetting-Galleries)
-- **Novelty Check:** **0 / 29** appear in SIMBAD or Spitzer `SPICY` (Kuhn et al. 2021), and **26 / 29 (`90%`)** were undetected even by deep VLT/HAWK-I imaging (Preibisch et al. 2014). All magnitudes are direct local-annulus aperture-corrected L3 AB photometry (`r_ap = 3.5 px`, `r_bg = 8–12 px`); `>XX.X` denotes forced 3σ AB upper limits.
+- **Novelty Check:** **0 / 29** appear in SIMBAD or Spitzer `SPICY` (Kuhn et al. 2021), and **26 / 29 (`90%`)** were undetected even by deep VISTA imaging (Preibisch et al. 2014). All magnitudes are direct local-annulus aperture-corrected L3 AB photometry (`r_ap = 3.5 px`, `r_bg = 8–12 px`); `>XX.X` denotes forced 3σ AB upper limits.
 
 ---
 

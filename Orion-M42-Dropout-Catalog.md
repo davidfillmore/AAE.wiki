@@ -17,7 +17,7 @@
 
 ## 1. Water Absorption (13)
 
-Six sources were listed as substellar from JWST images ([Luhman 2024](https://doi.org/10.3847/1538-3881/ad812a)); #1301 and #775 have spectra. Five were identified as M or L dwarfs from HST photometry. #2947 and #1719 are close to the limit (1.3σ and 0.9σ).
+Six sources were listed as substellar from JWST images ([Luhman 2024](https://doi.org/10.3847/1538-3881/ad812a)); #1301 and #775 have spectra. Five were identified as M or L dwarfs from HST photometry. #2947 and #1719 are close to the limit (1.3σ and 0.9σ). A second water band supports #2947 weakly and #1719 not at all.
 
 | ID | Roman-ONC | `F106` | `F158` | `F213` | Verified | JWST index | HST color | Earlier identification |
 |---:|---|---:|---:|---:|---|---|---|---|
