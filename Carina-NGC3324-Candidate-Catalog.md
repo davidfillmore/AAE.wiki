@@ -1,7 +1,7 @@
 # Carina / NGC 3324 (`PID 1059`): Catalog of Young Stars and Candidates
 
 > **Spectra are needed to confirm any of these as young stars.** JWST photometry shows a clear infrared excess for 34 of the 239 published sources. 32 more pass strict checks of the Roman data ([how we tested them](Carina-NGC3324-Cosmic-Cliffs-Overview)).  
-> This page replaces the [Master Discovery Catalog](Carina-NGC3324-Master-Discovery-Catalog) of December 13 and 14, 2026.  
+> This page replaces the "Master Discovery Catalog" of December 13 and 14, 2026.  
 > **Download:** [carina_ngc3324_candidates_revised.csv](https://raw.githubusercontent.com/davidfillmore/AAE/main/roman/carina_ngc3324/outputs/tables/carina_ngc3324_candidates_revised.csv), with the result of every check for all 239 sources.
 
 ## 1. What Became of the 239 Sources
@@ -137,5 +137,3 @@ Roman magnitudes are AB values. *Distance:* from the edge of the cloud in parsec
 ---
 
 **More:** [Overview](Carina-NGC3324-Cosmic-Cliffs-Overview) · [Data Quality](Carina-NGC3324-Commissioning-QA-and-Background2D-Audit)
-
-*Superseded pages of the first version:* [Master Discovery Catalog](Carina-NGC3324-Master-Discovery-Catalog) · [Visual Vetting Galleries](Carina-NGC3324-Visual-Vetting-Galleries)
